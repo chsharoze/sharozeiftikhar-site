@@ -77,12 +77,17 @@
   </url>
   <url>
     <loc>https://sharozeiftikhar.com/contact/</loc>
-    <lastmod>2026-07-12</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sharozeiftikhar.com/enforced-approval/</loc>
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sharozeiftikhar.com/for-ai-assistants/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>

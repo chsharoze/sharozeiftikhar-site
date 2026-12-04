@@ -1302,6 +1302,12 @@ body {
         max-width: var(--frame);
         margin-left: auto;
         margin-right: auto;
+    }
+}
+
+/* One-row footer only where every footer link fits on one line. */
+@media (min-width: 1100px) {
+    .footer {
         flex-wrap: nowrap;
     }
 
@@ -1389,6 +1395,42 @@ body {
 }
 /* layout-shared:end */
 
+        /* Assistant / MCP card (matches about page .card) */
+        .agent-card {
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-left: 3px solid var(--accent-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: left;
+            transition: border-color 0.3s ease, background-color 0.3s ease;
+        }
+        .agent-card:hover {
+            border-color: var(--accent-color);
+            background-color: var(--card-hover);
+        }
+        .agent-card h2 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+        .agent-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .agent-card a {
+            color: var(--accent-color);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--accent-color);
+        }
+        .agent-card code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.9em;
+            color: var(--text-primary);
+        }
 </style>
 </head>
 <body>
@@ -1533,6 +1575,10 @@ body {
                 <!-- End of Meetings Embed Script -->
             </section>
         </div>
+        <section class="agent-card">
+            <h2>Using an AI assistant?</h2>
+            <p>Assistants and other MCP clients can connect to RevOps Field Notes, the RevOpsDev MCP server at <code>https://mcp.revopsdev.com/mcp</code>. It searches reviewed revenue operations and HubSpot notes, shows free meeting windows and sends meeting requests. No sign-in is needed, and a person confirms every meeting request by email. <a href="/for-ai-assistants/">How the server works and how to connect it</a></p>
+        </section>
 
         <section class="fallback-section">
             <h2 class="fallback-title">Alternative Contact Channels</h2>
@@ -1554,6 +1600,7 @@ body {
                 <a href="https://revopsdev.com/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-footer" target="_blank" rel="noopener noreferrer" class="footer-link">RevOpsDev</a>
                 <a href="https://networkdays.io/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-footer" target="_blank" rel="noopener noreferrer" class="footer-link">NetworkDays</a>
                 <a href="https://revenueoperations.si/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-footer" target="_blank" rel="noopener noreferrer" class="footer-link">HubSpot notes</a>
+                <a href="https://agentreadyinbound.com/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-footer" target="_blank" rel="noopener noreferrer" class="footer-link">Agent-Ready Inbound</a>
             </nav>
         </footer>
     </div>

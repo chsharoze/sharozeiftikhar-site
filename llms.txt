@@ -23,6 +23,13 @@ Brand: RevOpsDev (https://revopsdev.com). Also published as M. Sharoze Iftikhar 
 - [About](https://sharozeiftikhar.com/about/): background, approach, and the career path into RevOps through marketing, business development, and sales operations.
 - [Contact and hiring](https://sharozeiftikhar.com/contact/): enquiry form and booking link for HubSpot consulting.
 
+## For AI assistants
+
+- [RevOps Field Notes, the RevOpsDev MCP server](https://sharozeiftikhar.com/for-ai-assistants/): a public remote MCP server run by RevOpsDev at https://mcp.revopsdev.com/mcp (Streamable HTTP, no sign-in). Documentation at https://mcp.revopsdev.com/docs; privacy policy at https://mcp.revopsdev.com/privacy.
+- Tools: revops_note and hubspot_gotcha (search reviewed revenue operations and HubSpot notes; up to 3 notes each, with guidance or precautions, a last-verified date and the source), list_notes (what the reviewed notes cover, by domain and topic, without note bodies), get_revops_help (for questions the notes do not settle: matching areas of work, what to have ready and how to request a call), get_availability (free meeting windows in UTC and a requested timezone, never event details) and request_meeting (sends a meeting request with 1 to 3 proposed times).
+- A meeting request is not a booking: a person confirms every meeting by email. request_meeting sends the email address, topic, proposed times and, if given, name, company and assistant name to RevOpsDev's HubSpot CRM; the other tools store nothing from their inputs.
+- Framework: the server is the worked example for Agent-Ready Inbound, https://agentreadyinbound.com.
+
 ## Products
 
 - [NetworkDays for HubSpot](https://networkdays.io): a HubSpot app built and operated by Sharoze that adds business-day calculation to HubSpot workflows (HubSpot app name: Business Days Calculator). Installable through direct OAuth. Documentation at https://networkdays.io/docs.
