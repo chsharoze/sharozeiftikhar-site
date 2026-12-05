@@ -1537,6 +1537,7 @@ body {
 
             <h2>Meeting requests</h2>
             <p>A meeting request sent through the server goes to Sharoze, not to a booking system. A person reads every request and replies by email to confirm a time or suggest another. Until that email arrives, no meeting is scheduled. People who prefer to book directly can use the scheduler on the <a href="/contact/">contact page</a>.</p>
+            <p>The same request can be sent from a plain web form at <a href="/request-a-call/">/request-a-call/</a>. The form also describes itself to assistants that run in the browser through WebMCP attributes on the form and its fields, following <a href="https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp">Chrome's WebMCP guide</a> (checked 5 December 2026). A person still confirms the time by email.</p>
 
             <h2>Privacy</h2>
             <p>The only tool that collects personal data is <code>request_meeting</code>. It sends the email address, topic and proposed times, the first name, last name and company if given, and, if given, the name of the assistant that made the request, to RevOpsDev's HubSpot CRM so the request can be answered. No marketing consent is collected. The other tools store nothing from their inputs, and <code>get_availability</code> reads free and busy time only. A usage log records the client software, tool names and times, never tool arguments or message content. The server sets no cookies. The full policy is at <a href="https://mcp.revopsdev.com/privacy">mcp.revopsdev.com/privacy</a>.</p>

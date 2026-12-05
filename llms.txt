@@ -22,6 +22,7 @@ Brand: RevOpsDev (https://revopsdev.com). Also published as M. Sharoze Iftikhar 
 
 - [About](https://sharozeiftikhar.com/about/): background, approach, and the career path into RevOps through marketing, business development, and sales operations.
 - [Contact and hiring](https://sharozeiftikhar.com/contact/): enquiry form and booking link for HubSpot consulting.
+- [Request a call](https://sharozeiftikhar.com/request-a-call/): a plain web form, with WebMCP attributes, that sends a request for a call; a person replies by email to confirm a time, and nothing is booked automatically.
 
 ## For AI assistants
 

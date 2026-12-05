@@ -1421,6 +1421,9 @@ body {
             color: var(--text-secondary);
             line-height: 1.6;
         }
+        .agent-card p + p {
+            margin-top: 0.75rem;
+        }
         .agent-card a {
             color: var(--accent-color);
             text-decoration: none;
@@ -1578,6 +1581,7 @@ body {
         <section class="agent-card">
             <h2>Using an AI assistant?</h2>
             <p>Assistants and other MCP clients can connect to RevOps Field Notes, the RevOpsDev MCP server at <code>https://mcp.revopsdev.com/mcp</code>. It searches reviewed revenue operations and HubSpot notes, shows free meeting windows and sends meeting requests. No sign-in is needed, and a person confirms every meeting request by email. <a href="/for-ai-assistants/">How the server works and how to connect it</a></p>
+            <p>The same request can be sent from a plain web form: <a href="/request-a-call/">request a call</a>.</p>
         </section>
 
         <section class="fallback-section">
