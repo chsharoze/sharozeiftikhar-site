@@ -1,0 +1,64 @@
+---
+title: "Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar"
+url: https://sharozeiftikhar.com/enforced-approval/
+description: "An open specification for server-side approval of exact AI agent writes. Read the Draft 0.2 mechanism, release limits and citation."
+---
+
+Sharoze Iftikhar · Draft 0.2 · 26 November 2026
+
+# Enforced Approval
+
+An open specification for server-side approval of exact agent actions.
+
+Enforced Approval defines rules for servers that write to a system of record on behalf of an AI agent. A guarded write needs approval for the exact change, from a person, a grant or a policy. The server checks it even when the client does not ask anyone. [Read the Draft 0.2 specification](https://github.com/chsharoze/enforced-approval/blob/v0.2.0/core.md).
+
+## The problem
+
+Many write tools tell the model to show a change and ask for approval. They also accept an argument, filled in by the model, saying approval happened. The server cannot distinguish an approved call from an unapproved one: the party proposing the change also reports the approval.
+
+A headless agent, a mistake or a prompt injection can set that argument. An approval can be reused for a later, different change. Afterwards, there may be no record showing who approved what. Asking the model to confirm leaves these gaps at the point where the server makes the write.
+
+## How it works
+
+1. **Hash the exact change.** The server builds a change object from the request, server, account and principal, the identity derived from the agent's credential. It computes a hash, leaving out fields that only claim approval happened.
+2. **Refuse without approval.** A guarded write with no approval for that hash does not run. The server returns a refusal explaining what is needed.
+3. **Obtain approval through a profile.** In the server-issued profile, a person signs in on the server's page, sees the change and approves or denies it; the client retries the same request without carrying a receipt. In the experimental signed-receipts profile, an organization-registered issuer signs a receipt that the client carries on its request.
+4. **Use it once.** An approval authorizes at most one execution and has an expiry. It cannot authorize a later, different change.
+5. **Bound future changes with grants.** On the approval page, the server fixes the grant's principal, account, operation and fields, for the shown records or, if an administrator enables it, any record the person may change. The person sets only a record limit and an expiry.
+6. **Record the decision and outcome.** The server writes a hash-chained record of each refusal, approval consumption and outcome, identifying the approver. Without an external anchor, the chain cannot detect rewriting by its own writer or removal of its newest records.
+
+## What is in the release
+
+The release includes the core specification, the server-issued approval profile, the experimental signed-receipts profile, numbered conformance tests, test vectors and a sandbox server. Each conformance test names the requirement it checks. The core covers the change hash, verification, refusals, consumption and audit; the profiles explain how approval is obtained.
+
+**The sandbox is a test harness, not a product.** Its sign-in accepts a typed test name, its data is synthetic and its key is public test material. Do not put it in front of a real system or real data.
+
+## Status and licence
+
+Draft 0.2, version 0.2.0, was released on 26 November 2026. This draft is frozen and open for review. There has been no live run of the Draft 0.2 sandbox in a client, no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.
+
+The specification text and code in version 0.2.0 are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Draft 0.1 retains CC BY 4.0 for its specification text. To give feedback, open a repository issue and name the document and requirement or test number.
+
+## Cite it
+
+Use the concept DOI for the work across versions. The version DOI below identifies the 0.2.0 release.
+
+Iftikhar, S. (2026). Enforced Approval: Server-side approval of exact agent actions (Version 0.2.0, Draft 0.2). Zenodo. [https://doi.org/10.5281/zenodo.24379987](https://doi.org/10.5281/zenodo.24379987)
+
+```
+@misc{iftikhar2026enforcedapproval,
+  author = {Iftikhar, Sharoze},
+  title = {Enforced Approval: Server-side
+    approval of exact agent actions},
+  year = {2026},
+  version = {0.2.0},
+  note = {Draft 0.2},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24379987},
+  url = {https://doi.org/10.5281/zenodo.24379987}
+}
+```
+
+## Links
+
+[Specification repository](https://github.com/chsharoze/enforced-approval) · [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.24379987) · [Version 0.2.0 DOI](https://doi.org/10.5281/zenodo.24570637) · [Sharoze Iftikhar on ORCID](https://orcid.org/0009-0007-6846-939X)
