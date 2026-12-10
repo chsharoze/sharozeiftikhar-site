@@ -14,12 +14,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar</title>
-    <meta name="description" content="An open specification for server-side approval of exact AI agent writes. Read the Draft 0.2 mechanism, release limits and citation.">
+    <meta name="description" content="An open specification for server-side approval of exact AI agent writes. Read the Draft 0.3 mechanism, release limits and citation.">
     <link rel="canonical" href="https://sharozeiftikhar.com/enforced-approval/">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar">
-    <meta property="og:description" content="An open specification for server-side approval of exact AI agent writes. Read the Draft 0.2 mechanism, release limits and citation.">
+    <meta property="og:description" content="An open specification for server-side approval of exact AI agent writes. Read the Draft 0.3 mechanism, release limits and citation.">
     <meta property="og:url" content="https://sharozeiftikhar.com/enforced-approval/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Sharoze Iftikhar">
@@ -28,7 +28,7 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar">
-    <meta name="twitter:description" content="An open specification for server-side approval of exact AI agent writes. Read the Draft 0.2 mechanism, release limits and citation.">
+    <meta name="twitter:description" content="An open specification for server-side approval of exact AI agent writes. Read the Draft 0.3 mechanism, release limits and citation.">
     <meta name="twitter:image" content="https://sharozeiftikhar.com/feature-images/og-card.png">
 
     <!-- Google Fonts -->
@@ -48,7 +48,7 @@
       "@id": "https://sharozeiftikhar.com/enforced-approval/#webpage",
       "url": "https://sharozeiftikhar.com/enforced-approval/",
       "name": "Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar",
-      "description": "An open specification for server-side approval of exact AI agent writes. Read the Draft 0.2 mechanism, release limits and citation.",
+      "description": "An open specification for server-side approval of exact AI agent writes. Read the Draft 0.3 mechanism, release limits and citation.",
       "mainEntity": {
         "@id": "https://sharozeiftikhar.com/enforced-approval/#spec"
       }
@@ -57,16 +57,19 @@
       "@type": "TechArticle",
       "@id": "https://sharozeiftikhar.com/enforced-approval/#spec",
       "name": "Enforced Approval: Server-side approval of exact agent actions",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "datePublished": "2026-11-26",
+      "dateModified": "2026-12-07",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
       "identifier": [
         "https://doi.org/10.5281/zenodo.24379987",
-        "https://doi.org/10.5281/zenodo.24570637"
+        "https://doi.org/10.5281/zenodo.24570637",
+        "https://doi.org/10.5281/zenodo.24947567"
       ],
       "sameAs": [
         "https://doi.org/10.5281/zenodo.24379987",
         "https://doi.org/10.5281/zenodo.24570637",
+        "https://doi.org/10.5281/zenodo.24947567",
         "https://github.com/chsharoze/enforced-approval",
         "https://www.wikidata.org/wiki/Q142417871"
       ],
@@ -1467,12 +1470,12 @@ body {
 
     <div class="wrapper">
         <main class="hero">
-            <p class="article-meta">Sharoze Iftikhar &middot; Draft 0.2 &middot; <time datetime="2026-11-26">26 November 2026</time></p>
+            <p class="article-meta">Sharoze Iftikhar &middot; Draft 0.3 &middot; <time datetime="2026-12-07">7 December 2026</time></p>
             <h1 class="title">Enforced Approval</h1>
             <p class="subhead">An open specification for server-side approval of exact agent actions.</p>
 
         <article class="article-body">
-            <p>Enforced Approval defines rules for servers that write to a system of record on behalf of an AI agent. A guarded write needs approval for the exact change, from a person, a grant or a policy. The server checks it even when the client does not ask anyone. <a href="https://github.com/chsharoze/enforced-approval/blob/v0.2.0/core.md">Read the Draft 0.2 specification</a>.</p>
+            <p>Enforced Approval defines rules for servers that write to a system of record on behalf of an AI agent. A guarded write needs approval for the exact change, from a person, a grant or a policy. The server checks it even when the client does not ask anyone. <a href="https://github.com/chsharoze/enforced-approval/blob/v0.3.0/core.md">Read the Draft 0.3 specification</a>.</p>
 
             <h2 class="section-title">The problem</h2>
             <p>Many write tools tell the model to show a change and ask for approval. They also accept an argument, filled in by the model, saying approval happened. The server cannot distinguish an approved call from an unapproved one: the party proposing the change also reports the approval.</p>
@@ -1493,26 +1496,26 @@ body {
             <p><strong>The sandbox is a test harness, not a product.</strong> Its sign-in accepts a typed test name, its data is synthetic and its key is public test material. Do not put it in front of a real system or real data.</p>
 
             <h2 class="section-title">Status and licence</h2>
-            <p>Draft 0.2, version 0.2.0, was released on 26 November 2026. This draft is frozen and open for review. There has been no live run of the Draft 0.2 sandbox in a client, no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.</p>
-            <p>The specification text and code in version 0.2.0 are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>. Draft 0.1 retains CC BY 4.0 for its specification text. To give feedback, open a repository issue and name the document and requirement or test number.</p>
+            <p>Draft 0.3, version 0.3.0, was released on 7 December 2026 and replaces Draft 0.2, which stays published as released. Draft 0.3 changes how the server-issued profile works with clients on MCP, and consumption now checks the state of the approval again inside its transaction; no change hash, error value or member changed. It is open for review. There has been no live run of the final Draft 0.3 text in any client, no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.</p>
+            <p>The specification text and code in version 0.3.0 are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>. Draft 0.1 retains CC BY 4.0 for its specification text. To give feedback, open a repository issue and name the document and requirement or test number.</p>
 
             <h2 class="section-title">Cite it</h2>
-            <p>Use the concept DOI for the work across versions. The version DOI below identifies the 0.2.0 release.</p>
-            <p>Iftikhar, S. (2026). <cite>Enforced Approval: Server-side approval of exact agent actions</cite> (Version 0.2.0, Draft 0.2). Zenodo. <a href="https://doi.org/10.5281/zenodo.24379987">https://doi.org/10.5281/zenodo.24379987</a></p>
+            <p>Use the concept DOI for the work across versions. The 0.3.0 release has its own version DOI, <a href="https://doi.org/10.5281/zenodo.24947567">10.5281/zenodo.24947567</a>.</p>
+            <p>Iftikhar, S. (2026). <cite>Enforced Approval: Server-side approval of exact agent actions</cite> (Version 0.3.0, Draft 0.3). Zenodo. <a href="https://doi.org/10.5281/zenodo.24379987">https://doi.org/10.5281/zenodo.24379987</a></p>
             <pre aria-label="BibTeX citation" style="white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; line-height: 1.6;">@misc{iftikhar2026enforcedapproval,
   author = {Iftikhar, Sharoze},
   title = {Enforced Approval: Server-side
     approval of exact agent actions},
   year = {2026},
-  version = {0.2.0},
-  note = {Draft 0.2},
+  version = {0.3.0},
+  note = {Draft 0.3},
   publisher = {Zenodo},
   doi = {10.5281/zenodo.24379987},
   url = {https://doi.org/10.5281/zenodo.24379987}
 }</pre>
 
             <h2 class="section-title">Links</h2>
-            <p><a href="https://github.com/chsharoze/enforced-approval">Specification repository</a> &middot; <a href="https://doi.org/10.5281/zenodo.24379987">Concept DOI (all versions)</a> &middot; <a href="https://doi.org/10.5281/zenodo.24570637">Version 0.2.0 DOI</a> &middot; <a href="https://orcid.org/0009-0007-6846-939X">Sharoze Iftikhar on ORCID</a></p>
+            <p><a href="https://github.com/chsharoze/enforced-approval">Specification repository</a> &middot; <a href="https://doi.org/10.5281/zenodo.24379987">Concept DOI (all versions)</a> &middot; <a href="https://doi.org/10.5281/zenodo.24947567">Version 0.3.0 DOI</a> &middot; <a href="https://orcid.org/0009-0007-6846-939X">Sharoze Iftikhar on ORCID</a></p>
         </article>
         </main>
         <footer class="footer">

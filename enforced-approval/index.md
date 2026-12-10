@@ -1,16 +1,16 @@
 ---
 title: "Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/enforced-approval/
-description: "An open specification for server-side approval of exact AI agent writes. Read the Draft 0.2 mechanism, release limits and citation."
+description: "An open specification for server-side approval of exact AI agent writes. Read the Draft 0.3 mechanism, release limits and citation."
 ---
 
-Sharoze Iftikhar · Draft 0.2 · 26 November 2026
+Sharoze Iftikhar · Draft 0.3 · 7 December 2026
 
 # Enforced Approval
 
 An open specification for server-side approval of exact agent actions.
 
-Enforced Approval defines rules for servers that write to a system of record on behalf of an AI agent. A guarded write needs approval for the exact change, from a person, a grant or a policy. The server checks it even when the client does not ask anyone. [Read the Draft 0.2 specification](https://github.com/chsharoze/enforced-approval/blob/v0.2.0/core.md).
+Enforced Approval defines rules for servers that write to a system of record on behalf of an AI agent. A guarded write needs approval for the exact change, from a person, a grant or a policy. The server checks it even when the client does not ask anyone. [Read the Draft 0.3 specification](https://github.com/chsharoze/enforced-approval/blob/v0.3.0/core.md).
 
 ## The problem
 
@@ -35,15 +35,15 @@ The release includes the core specification, the server-issued approval profile,
 
 ## Status and licence
 
-Draft 0.2, version 0.2.0, was released on 26 November 2026. This draft is frozen and open for review. There has been no live run of the Draft 0.2 sandbox in a client, no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.
+Draft 0.3, version 0.3.0, was released on 7 December 2026 and replaces Draft 0.2, which stays published as released. Draft 0.3 changes how the server-issued profile works with clients on MCP, and consumption now checks the state of the approval again inside its transaction; no change hash, error value or member changed. It is open for review. There has been no live run of the final Draft 0.3 text in any client, no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.
 
-The specification text and code in version 0.2.0 are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Draft 0.1 retains CC BY 4.0 for its specification text. To give feedback, open a repository issue and name the document and requirement or test number.
+The specification text and code in version 0.3.0 are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Draft 0.1 retains CC BY 4.0 for its specification text. To give feedback, open a repository issue and name the document and requirement or test number.
 
 ## Cite it
 
-Use the concept DOI for the work across versions. The version DOI below identifies the 0.2.0 release.
+Use the concept DOI for the work across versions. The 0.3.0 release has its own version DOI, [10.5281/zenodo.24947567](https://doi.org/10.5281/zenodo.24947567).
 
-Iftikhar, S. (2026). Enforced Approval: Server-side approval of exact agent actions (Version 0.2.0, Draft 0.2). Zenodo. [https://doi.org/10.5281/zenodo.24379987](https://doi.org/10.5281/zenodo.24379987)
+Iftikhar, S. (2026). Enforced Approval: Server-side approval of exact agent actions (Version 0.3.0, Draft 0.3). Zenodo. [https://doi.org/10.5281/zenodo.24379987](https://doi.org/10.5281/zenodo.24379987)
 
 ```
 @misc{iftikhar2026enforcedapproval,
@@ -51,8 +51,8 @@ Iftikhar, S. (2026). Enforced Approval: Server-side approval of exact agent acti
   title = {Enforced Approval: Server-side
     approval of exact agent actions},
   year = {2026},
-  version = {0.2.0},
-  note = {Draft 0.2},
+  version = {0.3.0},
+  note = {Draft 0.3},
   publisher = {Zenodo},
   doi = {10.5281/zenodo.24379987},
   url = {https://doi.org/10.5281/zenodo.24379987}
@@ -61,4 +61,4 @@ Iftikhar, S. (2026). Enforced Approval: Server-side approval of exact agent acti
 
 ## Links
 
-[Specification repository](https://github.com/chsharoze/enforced-approval) · [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.24379987) · [Version 0.2.0 DOI](https://doi.org/10.5281/zenodo.24570637) · [Sharoze Iftikhar on ORCID](https://orcid.org/0009-0007-6846-939X)
+[Specification repository](https://github.com/chsharoze/enforced-approval) · [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.24379987) · [Version 0.3.0 DOI](https://doi.org/10.5281/zenodo.24947567) · [Sharoze Iftikhar on ORCID](https://orcid.org/0009-0007-6846-939X)
