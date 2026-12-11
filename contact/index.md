@@ -14,6 +14,12 @@ When you send a message, share a brief overview of what you're trying to fix or 
 
 ## Book a call directly
 
+## Request a time, or let your AI assistant do it
+
+Pick from my real free times. Assistants such as Claude, ChatGPT and Chrome agents can use the same form. It is a request, not a booking: I confirm by email, and you get a calendar invite.
+
+Runs on [Agent-Ready Booking](https://agentreadybooking.com/), a RevOpsDev product.
+
 ## Using an AI assistant?
 
 Assistants and other MCP clients can connect to RevOps Field Notes, the RevOpsDev MCP server at `https://mcp.revopsdev.com/mcp`. It searches reviewed revenue operations and HubSpot notes, shows free meeting windows and sends meeting requests. No sign-in is needed, and a person confirms every meeting request by email. [How the server works and how to connect it](https://sharozeiftikhar.com/for-ai-assistants/)

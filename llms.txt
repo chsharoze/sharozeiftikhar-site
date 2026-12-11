@@ -22,6 +22,7 @@ Brand: RevOpsDev (https://revopsdev.com). Also published as M. Sharoze Iftikhar 
 
 - [About](https://sharozeiftikhar.com/about/): background, approach, and the career path into RevOps through marketing, business development, and sales operations.
 - [Contact and hiring](https://sharozeiftikhar.com/contact/): enquiry form and booking link for HubSpot consulting.
+- Book with Agent-Ready Booking: real free times and a request that Sharoze confirms by email, with a calendar invite on confirm. Remote MCP endpoint https://agentreadybooking.com/h/sharoze/mcp (tools get_availability and request_meeting, Streamable HTTP, no sign-in); HTTPS API GET https://agentreadybooking.com/h/sharoze/availability and POST https://agentreadybooking.com/h/sharoze/requests; the widget on the contact page exposes the same tools to Chrome agents via WebMCP. A request is not a booking.
 - [Request a call](https://sharozeiftikhar.com/request-a-call/): a plain web form, with WebMCP attributes, that sends a request for a call; a person replies by email to confirm a time, and nothing is booked automatically.
 
 ## For AI assistants
