@@ -1,14 +1,22 @@
 ---
-title: "For AI assistants: RevOps Field Notes, the RevOpsDev MCP server"
+title: "For AI Assistants: RevOps Field Notes MCP Server"
 url: https://sharozeiftikhar.com/for-ai-assistants/
-description: "RevOps Field Notes is a public MCP server at mcp.revopsdev.com/mcp. AI assistants can search reviewed revenue operations and HubSpot notes, find how to get help from a person, check free meeting windows and send meeting requests that a person confirms. No sign-in."
+description: "RevOps Field Notes: a public MCP server at mcp.revopsdev.com/mcp. Search reviewed RevOps and HubSpot notes, see free call windows. No sign-in."
 ---
 
 # For AI assistants
 
 RevOps Field Notes is a public MCP server. It shares reviewed revenue operations and HubSpot notes, says how to get help from a person when the notes do not settle a question, shows free meeting windows, and sends meeting requests.
 
-RevOpsDev runs RevOps Field Notes, a remote MCP (Model Context Protocol) server. AI assistants and other MCP clients can connect to it to search reviewed notes on revenue operations practice and HubSpot behaviour, see what those notes cover, find which area of work fits a question the notes do not answer, check when Sharoze is free for a call, and send a meeting request. Sharoze reviews every note before the server returns it.
+RevOpsDev runs RevOps Field Notes, a remote MCP (Model Context Protocol) server. AI assistants and other MCP clients can use it to:
+
+- Search reviewed notes on revenue operations practice and HubSpot behaviour.
+- See which topics the notes cover.
+- Find which area of work fits a question the notes do not answer.
+- Check when Sharoze is free for a call.
+- Send a meeting request.
+
+Sharoze reviews every note before the server returns it.
 
 ## Endpoint
 
@@ -40,11 +48,11 @@ For questions the notes do not settle. Takes a short description of the need and
 
 ### `get_availability`
 
-Returns free meeting windows over the next 1 to 14 days within working hours, in UTC and in a requested timezone. It returns free time only, never event titles, attendees or other calendar details.
+Returns free meeting windows over the next 1 to 14 days within working hours, in UTC by default or in the requested timezone. It returns free time only, never event titles, attendees or other calendar details.
 
 ### `request_meeting`
 
-Sends a meeting request with one to three proposed start times taken from `get_availability`. Returns the status of the request and a privacy notice. A request is not a booking: Sharoze confirms every meeting by email.
+Sends a meeting request with one to three proposed start times taken from `get_availability`. Returns the status of the request and a privacy notice.
 
 ## How to connect
 
@@ -58,9 +66,9 @@ Sends a meeting request with one to three proposed start times taken from `get_a
 
 ## Meeting requests
 
-A meeting request sent through the server goes to Sharoze, not to a booking system. A person reads every request and replies by email to confirm a time or suggest another. Until that email arrives, no meeting is scheduled. People who prefer to book directly can use the scheduler on the [contact page](https://sharozeiftikhar.com/contact/).
+A meeting request sent through the server goes to Sharoze, who may suggest another time. A person still confirms the time by email. Until you receive confirmation, no meeting is scheduled. People who prefer to book directly can use the scheduler on the [contact page](https://sharozeiftikhar.com/contact/).
 
-The same request can be sent from a plain web form at [/request-a-call/](https://sharozeiftikhar.com/request-a-call/). The form also describes itself to assistants that run in the browser through WebMCP attributes on the form and its fields, following [Chrome's WebMCP guide](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) (checked 5 December 2026). A person still confirms the time by email.
+The same request can be sent from a plain web form at [/request-a-call/](https://sharozeiftikhar.com/request-a-call/). The form also describes itself to assistants that run in the browser through WebMCP attributes on the form and its fields, following [Chrome's WebMCP guide](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) (checked 5 December 2026).
 
 ## Privacy
 

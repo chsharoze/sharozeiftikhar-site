@@ -1,22 +1,24 @@
 ---
 title: "Hire a HubSpot Consultant | Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/contact/
-description: "Hire an independent HubSpot consultant for CRM architecture, workflow automation, and custom-coded actions. Direct engagement, no agency layer. Based remote, working with revenue teams globally."
+description: "Hire an independent HubSpot consultant for CRM architecture, workflow automation and custom-coded actions. Direct engagement, no agency layer."
 ---
 
 # Work With Sharoze
 
-Tell me about your RevOps or automation challenge.
+Tell me your revenue operations problem, in plain terms, in the form below.
 
-When you send a message, share a brief overview of what you're trying to fix or build, which HubSpot hubs you are currently on, and a rough timeline. I typically respond to all inquiries within 1 business day.
+When you send a message, share a brief overview of what you're trying to fix or build, which HubSpot hubs you are currently on, and a rough timeline.
 
 ## Send a message
 
 ## Book a call directly
 
-## Request a time, or let your AI assistant do it
+## Book a free 30-minute call and pick a time that suits you.
 
-Pick from my real free times. Assistants such as Claude, ChatGPT and Chrome agents can use the same form. It is a request, not a booking: I confirm by email, and you get a calendar invite.
+I confirm your request by email and send a calendar invite. AI assistants such as Claude, ChatGPT and Chrome agents can use the same form.
+
+I typically respond to all inquiries within 1 business day.
 
 Runs on [Agent-Ready Booking](https://agentreadybooking.com/), a RevOpsDev product.
 

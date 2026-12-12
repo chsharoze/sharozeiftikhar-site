@@ -1,14 +1,16 @@
 ---
-title: "Enforced Approval: Server-Side Approval of Agent Writes | Sharoze Iftikhar"
+title: "Enforced Approval Spec: Agent Writes | Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/enforced-approval/
-description: "An open specification for server-side approval of exact AI agent writes. Read the Draft 0.3 mechanism, release limits and citation."
+description: "An open specification for server-side approval of exact AI agent changes. Read the Draft 0.3 mechanism, limits and citation."
 ---
-
-Sharoze Iftikhar · Draft 0.3 · 7 December 2026
 
 # Enforced Approval
 
 An open specification for server-side approval of exact agent actions.
+
+[Read the specification](https://github.com/chsharoze/enforced-approval/blob/v0.3.0/core.md)
+
+Sharoze Iftikhar · Draft 0.3 · 7 December 2026
 
 Enforced Approval defines rules for servers that write to a system of record on behalf of an AI agent. A guarded write needs approval for the exact change, from a person, a grant or a policy. The server checks it even when the client does not ask anyone. [Read the Draft 0.3 specification](https://github.com/chsharoze/enforced-approval/blob/v0.3.0/core.md).
 
@@ -16,7 +18,7 @@ Enforced Approval defines rules for servers that write to a system of record on 
 
 Many write tools tell the model to show a change and ask for approval. They also accept an argument, filled in by the model, saying approval happened. The server cannot distinguish an approved call from an unapproved one: the party proposing the change also reports the approval.
 
-A headless agent, a mistake or a prompt injection can set that argument. An approval can be reused for a later, different change. Afterwards, there may be no record showing who approved what. Asking the model to confirm leaves these gaps at the point where the server makes the write.
+A headless agent (one running with no person watching), a mistake or a prompt injection (instructions hidden in content the agent reads) can set that argument. An approval can be reused for a later, different change. Afterwards, there may be no record showing who approved what. Asking the model to confirm leaves these gaps at the point where the server makes the write.
 
 ## How it works
 
@@ -35,7 +37,7 @@ The release includes the core specification, the server-issued approval profile,
 
 ## Status and licence
 
-Draft 0.3, version 0.3.0, was released on 7 December 2026 and replaces Draft 0.2, which stays published as released. Draft 0.3 changes how the server-issued profile works with clients on MCP, and consumption now checks the state of the approval again inside its transaction; no change hash, error value or member changed. It is open for review. There has been no live run of the final Draft 0.3 text in any client, no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.
+Draft 0.3, version 0.3.0, was released on 7 December 2026 and replaces Draft 0.2, which stays published as released. Draft 0.3 changes how the server-issued profile works with clients on MCP, and consumption now checks the state of the approval again inside its transaction; no change hash, error value or member changed. It is open for review. No client has run the final Draft 0.3 text yet, so treat it as untested. There has been no independent server implementation and no human security review. Signed receipts have only been exercised by the sandbox's conformance tests.
 
 The specification text and code in version 0.3.0 are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Draft 0.1 retains CC BY 4.0 for its specification text. To give feedback, open a repository issue and name the document and requirement or test number.
 

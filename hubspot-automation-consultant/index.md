@@ -1,5 +1,5 @@
 ---
-title: "What Does a HubSpot Automation Consultant Actually Do? | Sharoze Iftikhar"
+title: "What a HubSpot Automation Consultant Does | Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/hubspot-automation-consultant/
 description: "What a HubSpot automation consultant works on, what they do not do, the signs you need one, and where AI fits once the CRM foundation is sound."
 ---

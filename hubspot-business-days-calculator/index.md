@@ -1,7 +1,7 @@
 ---
 title: "How I Built NetworkDays, a HubSpot App | Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/hubspot-business-days-calculator/
-description: "How to calculate business days in HubSpot: the build journey behind NetworkDays, from workflow actions to billing integrity, 552 automated tests, and production observability."
+description: "How to calculate business days in HubSpot: building NetworkDays with workflow actions, billing safeguards, 552 automated tests and production observability."
 ---
 
 Build journey

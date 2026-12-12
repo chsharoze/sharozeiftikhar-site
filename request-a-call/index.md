@@ -1,7 +1,7 @@
 ---
 title: "Request a call with Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/request-a-call/
-description: "Request a call with Sharoze Iftikhar about RevOps, HubSpot or AI workflow automation. A person replies by email to confirm a time; nothing is booked automatically."
+description: "Request a call with Sharoze Iftikhar about RevOps, HubSpot or AI workflow automation. A person confirms the time by email. No automatic booking."
 ---
 
 # Request a call

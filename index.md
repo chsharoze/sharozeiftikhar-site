@@ -6,6 +6,8 @@ description: "Independent HubSpot consultant and HubSpot expert for CRM architec
 
 # Sharoze Iftikhar
 
+## HubSpot Consultant for CRM Architecture and AI Automation
+
 Senior RevOps Consultant HubSpot Consultant AI Solutions Architect HubSpot Certified Trainer
 
 [View LinkedIn](https://www.linkedin.com/in/sharoze/) [Get in Touch](https://sharozeiftikhar.com/contact/)
@@ -16,19 +18,21 @@ with Sharoze Iftikhar
 
 I design, build, and scale the RevOps systems that make growth predictable. Full-funnel HubSpot work that bridges strategy and execution, from your GTM engine to hands-on implementation and continuous optimisation.
 
-## [RevOps Architecture](https://sharozeiftikhar.com/revops-architecture/)
+## What I do
+
+### [RevOps Architecture](https://sharozeiftikhar.com/revops-architecture/)
 
 CRM design, pipeline structure, reporting that actually means something.
 
-## [AI Workflow Automation](https://sharozeiftikhar.com/ai-workflow-automation/)
+### [AI Workflow Automation](https://sharozeiftikhar.com/ai-workflow-automation/)
 
 LLM-powered tools and agents built into the stack you already run.
 
-## [HubSpot Implementation](https://sharozeiftikhar.com/services/)
+### [HubSpot Implementation](https://sharozeiftikhar.com/services/)
 
 Portal builds, migrations, and audits that set HubSpot up right the first time.
 
-## [HubSpot Training for Teams](https://sharozeiftikhar.com/hubspot-training/)
+### [HubSpot Training for Teams](https://sharozeiftikhar.com/hubspot-training/)
 
 Certified training for teams who want to use HubSpot the way it was built to work.
 
@@ -36,9 +40,9 @@ Certified training for teams who want to use HubSpot the way it was built to wor
 
 I work as an independent HubSpot consultant and [HubSpot expert](https://sharozeiftikhar.com/hubspot-expert/), embedding with revenue teams to design CRM architecture, build workflow automations, and ship custom-coded workflow actions that the native editor can't handle. With 26+ HubSpot certifications and an active HubSpot Trainer credential, I focus on HubSpot implementations where off-the-shelf setups fall short: complex pipelines, AI-augmented RevOps, and integrations that need to actually hold up under real load.
 
-Proven impact
+## Proven impact
 
-## Systems that move real numbers
+Systems that move real numbers
 
 A selection of outcomes from recent RevOps and HubSpot engagements. Clients anonymized.
 

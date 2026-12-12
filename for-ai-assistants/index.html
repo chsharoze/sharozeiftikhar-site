@@ -13,16 +13,16 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For AI assistants: RevOps Field Notes, the RevOpsDev MCP server</title>
-    <meta name="description" content="RevOps Field Notes is a public MCP server at mcp.revopsdev.com/mcp. AI assistants can search reviewed revenue operations and HubSpot notes, find how to get help from a person, check free meeting windows and send meeting requests that a person confirms. No sign-in.">
+    <title>For AI Assistants: RevOps Field Notes MCP Server</title>
+    <meta name="description" content="RevOps Field Notes: a public MCP server at mcp.revopsdev.com/mcp. Search reviewed RevOps and HubSpot notes, see free call windows. No sign-in.">
     <link rel="canonical" href="https://sharozeiftikhar.com/for-ai-assistants/">
 
     <!-- GTM: paste Google Tag Manager <head> snippet here -->
     <!-- GTM: paste Google Tag Manager <body> snippet after opening <body> tag -->
 
     <!-- Open Graph -->
-    <meta property="og:title" content="For AI assistants: RevOps Field Notes, the RevOpsDev MCP server">
-    <meta property="og:description" content="RevOps Field Notes is a public MCP server at mcp.revopsdev.com/mcp. AI assistants can search reviewed revenue operations and HubSpot notes, find how to get help from a person, check free meeting windows and send meeting requests that a person confirms. No sign-in.">
+    <meta property="og:title" content="For AI Assistants: RevOps Field Notes MCP Server">
+    <meta property="og:description" content="RevOps Field Notes: a public MCP server at mcp.revopsdev.com/mcp. Search reviewed RevOps and HubSpot notes, see free call windows. No sign-in.">
     <meta property="og:url" content="https://sharozeiftikhar.com/for-ai-assistants/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sharoze Iftikhar">
@@ -30,8 +30,8 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="For AI assistants: RevOps Field Notes, the RevOpsDev MCP server">
-    <meta name="twitter:description" content="RevOps Field Notes is a public MCP server at mcp.revopsdev.com/mcp. AI assistants can search reviewed revenue operations and HubSpot notes, find how to get help from a person, check free meeting windows and send meeting requests that a person confirms. No sign-in.">
+    <meta name="twitter:title" content="For AI Assistants: RevOps Field Notes MCP Server">
+    <meta name="twitter:description" content="RevOps Field Notes: a public MCP server at mcp.revopsdev.com/mcp. Search reviewed RevOps and HubSpot notes, see free call windows. No sign-in.">
     <meta name="twitter:image" content="https://sharozeiftikhar.com/feature-images/og-card.png">
 
     <!-- Google Fonts -->
@@ -122,7 +122,7 @@
           "@id": "https://sharozeiftikhar.com/for-ai-assistants/#webpage",
           "url": "https://sharozeiftikhar.com/for-ai-assistants/",
           "name": "For AI assistants: RevOps Field Notes, the RevOpsDev MCP server",
-          "description": "RevOps Field Notes is a public MCP server at mcp.revopsdev.com/mcp. AI assistants can search reviewed revenue operations and HubSpot notes, find how to get help from a person, check free meeting windows and send meeting requests that a person confirms. No sign-in.",
+          "description": "RevOps Field Notes: a public MCP server at mcp.revopsdev.com/mcp. Search reviewed RevOps and HubSpot notes, see free call windows. No sign-in.",
           "datePublished": "2026-12-05",
           "dateModified": "2026-12-05",
           "about": {
@@ -285,6 +285,12 @@
 
         .bio p {
             font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .bio ul {
+            padding-left: 1.25rem;
             color: var(--text-secondary);
             line-height: 1.7;
         }
@@ -1489,7 +1495,15 @@ body {
             <p class="subhead">RevOps Field Notes is a public MCP server. It shares reviewed revenue operations and HubSpot notes, says how to get help from a person when the notes do not settle a question, shows free meeting windows, and sends meeting requests.</p>
 
         <section class="bio">
-            <p>RevOpsDev runs RevOps Field Notes, a remote MCP (Model Context Protocol) server. AI assistants and other MCP clients can connect to it to search reviewed notes on revenue operations practice and HubSpot behaviour, see what those notes cover, find which area of work fits a question the notes do not answer, check when Sharoze is free for a call, and send a meeting request. Sharoze reviews every note before the server returns it.</p>
+            <p>RevOpsDev runs RevOps Field Notes, a remote MCP (Model Context Protocol) server. AI assistants and other MCP clients can use it to:</p>
+            <ul>
+                <li>Search reviewed notes on revenue operations practice and HubSpot behaviour.</li>
+                <li>See which topics the notes cover.</li>
+                <li>Find which area of work fits a question the notes do not answer.</li>
+                <li>Check when Sharoze is free for a call.</li>
+                <li>Send a meeting request.</li>
+            </ul>
+            <p>Sharoze reviews every note before the server returns it.</p>
 
             <h2>Endpoint</h2>
             <p>The server uses the Streamable HTTP transport. It needs no sign-in, API key or account.</p>
@@ -1519,11 +1533,11 @@ body {
                 </div>
                 <div class="card">
                     <h3 class="card-title"><code>get_availability</code></h3>
-                    <p class="card-desc">Returns free meeting windows over the next 1 to 14 days within working hours, in UTC and in a requested timezone. It returns free time only, never event titles, attendees or other calendar details.</p>
+                    <p class="card-desc">Returns free meeting windows over the next 1 to 14 days within working hours, in UTC by default or in the requested timezone. It returns free time only, never event titles, attendees or other calendar details.</p>
                 </div>
                 <div class="card">
                     <h3 class="card-title"><code>request_meeting</code></h3>
-                    <p class="card-desc">Sends a meeting request with one to three proposed start times taken from <code>get_availability</code>. Returns the status of the request and a privacy notice. A request is not a booking: Sharoze confirms every meeting by email.</p>
+                    <p class="card-desc">Sends a meeting request with one to three proposed start times taken from <code>get_availability</code>. Returns the status of the request and a privacy notice.</p>
                 </div>
             </div>
         </section>
@@ -1536,8 +1550,8 @@ body {
             <p><strong>Other MCP clients.</strong> Add a remote server that uses Streamable HTTP and point it at the same URL. The tools appear once the client connects.</p>
 
             <h2>Meeting requests</h2>
-            <p>A meeting request sent through the server goes to Sharoze, not to a booking system. A person reads every request and replies by email to confirm a time or suggest another. Until that email arrives, no meeting is scheduled. People who prefer to book directly can use the scheduler on the <a href="/contact/">contact page</a>.</p>
-            <p>The same request can be sent from a plain web form at <a href="/request-a-call/">/request-a-call/</a>. The form also describes itself to assistants that run in the browser through WebMCP attributes on the form and its fields, following <a href="https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp">Chrome's WebMCP guide</a> (checked 5 December 2026). A person still confirms the time by email.</p>
+            <p>A meeting request sent through the server goes to Sharoze, who may suggest another time. A person still confirms the time by email. Until you receive confirmation, no meeting is scheduled. People who prefer to book directly can use the scheduler on the <a href="/contact/">contact page</a>.</p>
+            <p>The same request can be sent from a plain web form at <a href="/request-a-call/">/request-a-call/</a>. The form also describes itself to assistants that run in the browser through WebMCP attributes on the form and its fields, following <a href="https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp">Chrome's WebMCP guide</a> (checked 5 December 2026).</p>
 
             <h2>Privacy</h2>
             <p>The only tool that collects personal data is <code>request_meeting</code>. It sends the email address, topic and proposed times, the first name, last name and company if given, and, if given, the name of the assistant that made the request, to RevOpsDev's HubSpot CRM so the request can be answered. No marketing consent is collected. The other tools store nothing from their inputs, and <code>get_availability</code> reads free and busy time only. A usage log records the client software, tool names and times, never tool arguments or message content. The server sets no cookies. The full policy is at <a href="https://mcp.revopsdev.com/privacy">mcp.revopsdev.com/privacy</a>.</p>

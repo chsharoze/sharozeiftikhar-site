@@ -1,12 +1,14 @@
 ---
-title: "About Sharoze Iftikhar: HubSpot Consultant & RevOps Architect"
+title: "About Sharoze Iftikhar: HubSpot Consultant and RevOps"
 url: https://sharozeiftikhar.com/about/
-description: "Sharoze Iftikhar is an independent HubSpot consultant and certified HubSpot Trainer with 26+ HubSpot certifications, building CRM architecture and AI-powered revenue systems for growing teams."
+description: "Independent HubSpot consultant and certified HubSpot Trainer with 26+ certifications, building CRM architecture and AI revenue systems."
 ---
 
 # About Sharoze Iftikhar
 
 Senior RevOps Consultant, AI Solutions Architect, and HubSpot Certified Trainer.
+
+## Background
 
 I design HubSpot revenue systems and build AI automation for B2B revenue teams. My work sits where two things meet: the operational plumbing that makes a CRM actually drive revenue, and the AI tooling that takes the repetitive, judgement-heavy work off a team's plate. The throughline is the same in both cases - make the system do the work reliably, so the people don't have to.
 
@@ -16,11 +18,9 @@ The proof is in what I've shipped. I built **NetworkDays**, a HubSpot app that b
 
 Read the [NetworkDays build journey](https://sharozeiftikhar.com/hubspot-business-days-calculator/) for the engineering and operating decisions behind the app.
 
-My approach is minimal and deliberate. I'd rather ship one thing that works than five things that demo well and break in production. Every tool, integration, and dependency has to earn its place. When the answer is to do less, I do less. That discipline carries into how I build AI systems too - for knowledge retrieval I favour hybrid CAG over naive RAG, because grounding an agent in structured, queryable truth beats stuffing it with fuzzy chunks and hoping the embeddings line up. Correct beats clever, every time.
+My approach is minimal and deliberate. I'd rather ship one thing that works than five things that demo well and break in production. Every tool, integration, and dependency has to earn its place. When the answer is to do less, I do less. That discipline carries into how I build AI systems too - for knowledge retrieval I favour hybrid CAG over naive RAG (grounding the AI in your own CRM data and documents), because grounding an agent in structured, queryable truth beats stuffing it with fuzzy chunks and hoping the embeddings line up. Correct beats clever, every time.
 
 I work with clients worldwide - across time zones, mostly async, always with a bias toward systems that keep running whether or not I'm in the room. If you're a revenue team trying to make HubSpot do more, or you want AI automation that's actually wired into how your business operates rather than bolted on, that's the work I do.
-
-## HubSpot Consultant Background
 
 As a HubSpot consultant, my work sits at the intersection of CRM architecture and automation engineering. I design HubSpot implementations for revenue teams that have outgrown template setups: complex pipeline logic, custom-coded workflow actions, Data Hub syncs, and AI agents wired into the CRM rather than bolted on. The HubSpot Trainer credential and 26+ HubSpot certifications reflect depth across the platform, not breadth across agencies or industries. I'm also a solo practitioner, which means the person scoping your build is the person shipping it.
 
@@ -31,6 +31,8 @@ I did not start in revenue operations, and I did not jump there from a desk. The
 From there I worked across the commercial side of the business before any of it was called RevOps. Three years in marketing, PR, and compliance, then a move into business development, then into sales operations, where the HubSpot and systems work started to take over. RevOps is where all of that converged. I had done the marketing, carried a sales number, and run the operations, so building the engine that ties those functions together was the natural next step, not a left turn. Today that means enterprise CRM architecture, post-merger consolidation, attribution, and AI automation for revenue teams.
 
 The throughline is a way of thinking. My training is in Public Administration, and research, marketing, sales, and operations all reward the same habits: model how the system actually works, reason under incomplete information, design for the real constraints, and refuse to claim more than the data shows. The subjects changed. The discipline did not.
+
+## Certifications
 
 ### HubSpot Certified Trainer
 
@@ -57,3 +59,5 @@ Enforced Approval: server-side approval of AI agent writes. [Read the spec](http
 revopsdev.com + networkdays.io
 
 [Work with me](https://sharozeiftikhar.com/contact/)
+
+## [Work with me](https://sharozeiftikhar.com/contact/)
