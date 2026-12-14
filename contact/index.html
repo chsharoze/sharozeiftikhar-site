@@ -12,6 +12,9 @@
 
 
     <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hire a HubSpot Consultant | Sharoze Iftikhar</title>
     <meta name="description" content="Hire an independent HubSpot consultant for CRM architecture, workflow automation and custom-coded actions. Direct engagement, no agency layer.">
@@ -377,9 +380,17 @@
             color: inherit;
         }
 
+        #contact-form {
+            min-height: 560px;
+        }
+
         .meetings-iframe-container {
             width: 100%;
-            min-height: 660px;
+            min-height: 756px;
+        }
+
+        .meetings-iframe-container > iframe {
+            display: block;
         }
 
         /* Dark-theme overrides for the embedded HubSpot form */
@@ -1568,12 +1579,16 @@ body {
             <section class="contact-block">
                 <h2 class="block-title">Send a message</h2>
                 <!-- HubSpot Form Embed -->
-                <script charset="utf-8" type="text/javascript" src="//js-na2.hsforms.net/forms/embed/v2.js"></script>
+                <div id="contact-form"></div>
+                <script id="contact-form-script" defer src="https://js-na2.hsforms.net/forms/embed/v2.js" onerror="document.getElementById('contact-form').style.minHeight = '0'"></script>
                 <script>
-                  hbspt.forms.create({
-                    portalId: "45646869",
-                    formId: "08cd6a80-8ddc-4f99-8f2c-4c6334b3f3c1",
-                    region: "na2"
+                  document.getElementById("contact-form-script").addEventListener("load", function () {
+                    hbspt.forms.create({
+                      portalId: "45646869",
+                      formId: "08cd6a80-8ddc-4f99-8f2c-4c6334b3f3c1",
+                      region: "na2",
+                      target: "#contact-form"
+                    });
                   });
                 </script>
             </section>
@@ -1582,7 +1597,7 @@ body {
                 <h2 class="block-title">Book a call directly</h2>
                 <!-- Start of Meetings Embed Script -->
                 <div class="meetings-iframe-container" data-src="https://meetings-na2.hubspot.com/sharoze1?embed=true"></div>
-                <script type="text/javascript" src="https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js"></script>
+                <script defer src="https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js"></script>
                 <!-- End of Meetings Embed Script -->
             </section>
         </div>
