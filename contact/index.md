@@ -26,7 +26,7 @@ Runs on [Agent-Ready Booking](https://agentreadybooking.com/), a RevOpsDev produ
 
 RevOps Field Notes is a free connector in the Claude directory. It answers from reviewed, dated notes on revenue operations and HubSpot behaviour, and can request a meeting with me when the notes don't settle it.
 
-[Add to Claude](https://claude.ai/directory/connectors/revops)
+[Add to Claude](https://claude.ai/directory/revops)
 
 [Other AI apps: add https://mcp.revopsdev.com/mcp as a custom connector](https://mcp.revopsdev.com/docs)
 
