@@ -126,6 +126,12 @@ Yes, I work as a HubSpot freelancer and independent consultant, not an agency. Y
 
 Yes, with 26+ HubSpot certifications. I build the platform, then train teams on what I build. See [HubSpot Training](https://sharozeiftikhar.com/hubspot-training/).
 
+## What I build and run
+
+The products and sites I run, from client work to tools for AI assistants.
+
+[ **RevOpsDev**RevOps architecture and HubSpot builds ](https://revopsdev.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **NetworkDays**business days for HubSpot workflows ](https://networkdays.io/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **RevOps Field Notes**reviewed notes for AI assistants (MCP) ](https://claude.ai/directory/revops) [ **Agent-Ready Inbound**the framework for AI-assistant inbound ](https://agentreadyinbound.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **RevOps notes**practice notes ](https://revenueoperations.si/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack)
+
 ## Let's make your revenue operations predictable.
 
 [Book a call](https://sharozeiftikhar.com/contact/)

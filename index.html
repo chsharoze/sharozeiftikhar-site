@@ -1697,6 +1697,85 @@ body {
             color: var(--accent-color);
             border-color: var(--accent-color);
         }
+        .build-stack {
+            width: 100%;
+            max-width: var(--read);
+        }
+
+        .build-stack .section-head {
+            text-align: center;
+        }
+
+        .build-layers {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .build-layer {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            border: 1px solid #484848;
+            border-radius: 14px;
+            background: linear-gradient(110deg, #343434df, #1a1a1acc);
+            box-shadow: 0 3px 0 var(--border-color), 0 12px 24px #0005;
+            color: var(--text-primary);
+            text-decoration: none;
+            line-height: 1.4;
+        }
+
+        .build-layer strong {
+            display: block;
+            font-size: 1.125rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .build-layer small {
+            font-size: 0.9375rem;
+            color: #c8c8c8;
+        }
+
+        .build-layer span[aria-hidden] {
+            color: var(--accent-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .build-layer span:last-child {
+            margin-left: auto;
+            font-size: 1.5rem;
+        }
+
+        .build-layer:is(:hover, :focus) {
+            --lift: 12px;
+            color: var(--accent-color);
+            border-color: currentColor;
+            background: linear-gradient(110deg, #513919ee, #221c14dd);
+            box-shadow: 0 3px 0 var(--accent-hover), 0 12px 28px #0008;
+        }
+
+        .build-layer:focus-visible {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 4px;
+        }
+
+        @media (min-width: 640px) and (prefers-reduced-motion: no-preference) {
+            .build-layers {
+                perspective: 2200px;
+                place-items: center;
+                padding-block: 15.5rem 13rem;
+            }
+
+            .build-layer {
+                grid-area: 1 / 1;
+                width: 82%;
+                min-height: 6rem;
+                padding-inline: 1.5rem;
+                gap: 1.5rem;
+                transform: rotateX(44deg) rotateZ(-8deg) translateZ(calc(var(--depth) + var(--lift, 0px)));
+                transition: transform 180ms ease;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1991,6 +2070,40 @@ body {
                 <details><summary>Are you a HubSpot expert?</summary><p class="faq-a">Yes. I hold a HubSpot Certified Trainer credential alongside 26+ individual HubSpot certifications across Marketing Hub, Sales Hub, Service Hub, Data Hub, and the AI tools. The trainer credential matters here: it means I've been certified to teach HubSpot's own coursework, which is a different review process than the standard practitioner exams. My day-to-day work is hands-on implementation rather than classroom delivery, but the depth across the platform is what lets me handle the cases that stall most teams.</p></details>
                 <details><summary>Do you work as a HubSpot freelancer?</summary><p class="faq-a">Yes, I work as a HubSpot freelancer and independent consultant, not an agency. You work directly with me on every engagement: scoping, build, review, handoff. There is no account manager layer, no junior handoff mid-project, and no markup from subcontractors. That's a deliberate choice. It suits clients who want a single accountable builder on HubSpot work, and it keeps my focus narrow enough to stay genuinely expert rather than generalist.</p></details>
                 <details><summary>Are you a HubSpot Certified Trainer?</summary><p class="faq-a">Yes, with 26+ HubSpot certifications. I build the platform, then train teams on what I build. See <a href="/hubspot-training/">HubSpot Training</a>.</p></details>
+            </div>
+        </section>
+
+        <section class="build-stack" aria-labelledby="build-title">
+            <div class="section-head">
+                <h2 class="section-title" id="build-title">What I build and run</h2>
+                <p class="section-sub">The products and sites I run, from client work to tools for AI assistants.</p>
+            </div>
+            <div class="build-layers">
+                <a class="build-layer" style="--depth: 16rem" href="https://revopsdev.com/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-stack">
+                    <span aria-hidden="true">01</span>
+                    <span><strong>RevOpsDev</strong><small>RevOps architecture and HubSpot builds</small></span>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a class="build-layer" style="--depth: 8rem" href="https://networkdays.io/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-stack">
+                    <span aria-hidden="true">02</span>
+                    <span><strong>NetworkDays</strong><small>business days for HubSpot workflows</small></span>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a class="build-layer" style="--depth: 0rem" href="https://claude.ai/directory/revops">
+                    <span aria-hidden="true">03</span>
+                    <span><strong>RevOps Field Notes</strong><small>reviewed notes for AI assistants (MCP)</small></span>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a class="build-layer" style="--depth: -8rem" href="https://agentreadyinbound.com/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-stack">
+                    <span aria-hidden="true">04</span>
+                    <span><strong>Agent-Ready Inbound</strong><small>the framework for AI-assistant inbound</small></span>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a class="build-layer" style="--depth: -16rem" href="https://revenueoperations.si/?utm_source=sharozeiftikhar.com&amp;utm_medium=referral&amp;utm_campaign=si-stack">
+                    <span aria-hidden="true">05</span>
+                    <span><strong>RevOps notes</strong><small>practice notes</small></span>
+                    <span aria-hidden="true">↗</span>
+                </a>
             </div>
         </section>
 
