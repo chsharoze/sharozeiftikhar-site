@@ -22,6 +22,14 @@ I typically respond to all inquiries within 1 business day.
 
 Runs on [Agent-Ready Booking](https://agentreadybooking.com/), a RevOpsDev product.
 
+## Ask Claude about RevOps and HubSpot
+
+RevOps Field Notes is a free connector in the Claude directory. It answers from reviewed, dated notes on revenue operations and HubSpot behaviour, and can request a meeting with me when the notes don't settle it.
+
+[Add to Claude](https://claude.ai/directory/connectors/revops)
+
+[Other AI apps: add https://mcp.revopsdev.com/mcp as a custom connector](https://mcp.revopsdev.com/docs)
+
 ## Using an AI assistant?
 
 Assistants and other MCP clients can connect to RevOps Field Notes, the RevOpsDev MCP server at `https://mcp.revopsdev.com/mcp`. It searches reviewed revenue operations and HubSpot notes, shows free meeting windows and sends meeting requests. No sign-in is needed, and a person confirms every meeting request by email. [How the server works and how to connect it](https://sharozeiftikhar.com/for-ai-assistants/)
