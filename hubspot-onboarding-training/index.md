@@ -1,14 +1,20 @@
 ---
-title: "HubSpot Onboarding Training for Teams, Week by Week"
+title: "HubSpot Onboarding Training: Academy Plus Live Sessions"
 url: https://sharozeiftikhar.com/hubspot-onboarding-training/
-description: "Role-based HubSpot onboarding training in your own portal, spaced over several weeks, for teams new to HubSpot or bringing in new hires."
+description: "HubSpot Academy onboarding courses teach the product. This week-by-week program trains your team on your own portal, role by role."
 ---
 
-# HubSpot Onboarding Training for Teams, Week by Week
+# HubSpot Onboarding Training, Week by Week
 
 Onboarding for a team that is new to HubSpot, or for new hires joining a portal that already runs.
 
 A one-day workshop feels productive, then fades. People leave with notes, a demo portal and no practice, and three weeks later the same questions come back. Onboarding works better spaced out: a short session, a week of real work in the portal, another session that answers what came up. I run that program for teams new to HubSpot and for new hires joining a portal that already runs, with sessions built for each role instead of one agenda for everyone.
+
+## HubSpot Academy onboarding courses and where live training fits
+
+I recommend HubSpot Academy onboarding courses for the product basics before we meet. Then I ask each person to bring one question about your portal. A rep might know how to move a deal and still be unsure whether a verbal yes is enough to move it to the next stage.
+
+In week one, we pick a real deal and agree on what the rep needs to see before moving it. Over the next week, the rep applies that rule to their own deals. In week two, we bring the borderline cases back to the group and have the manager explain how they would handle each one.
 
 ## Who this is for
 
@@ -18,7 +24,7 @@ Most teams arrive here at one of two moments: after an implementation, when the 
 - New hires joining a portal that already has pipelines, properties and templates.
 - A team moving from another CRM, where every screen is new.
 - Managers who want one shared baseline across roles.
-- An admin who has been asked to run onboarding internally and wants a structure to follow.
+- An admin asked to run onboarding internally who needs a plan for new hires and [HubSpot admin training](https://sharozeiftikhar.com/hubspot-admin-training/) to maintain the portal.
 
 ## What the team learns
 
@@ -40,7 +46,7 @@ Sessions are recorded on request. The program is scoped on a short call: how man
 
 ## Why a certified trainer who also builds HubSpot systems
 
-**HubSpot Certified Trainer** is the credential I carry from HubSpot Academy, an official certification that required an exam and a practicum reviewed by HubSpot. My 26+ HubSpot certifications span Revenue Operations, Platform Consulting, Sales Hub and Marketing Hub.
+[HubSpot Certified Trainer](https://sharozeiftikhar.com/hubspot-training/) is the credential I carry from HubSpot Academy, an official certification that required an exam and a practicum reviewed by HubSpot. My 26+ HubSpot certifications span Revenue Operations, Platform Consulting, Sales Hub and Marketing Hub.
 
 I also build the systems people are being onboarded into: custom-coded workflow actions, a HubSpot app I built and operate, and RevOps architecture during a PE-backed three-company merger. Onboarding benefits from that in two ways. I can explain why a property or workflow exists, and when the honest answer is that it should not, I can say what to change instead of teaching a workaround as if it were the process.
 
@@ -73,6 +79,10 @@ View access helps me prepare with real records. Training can also run on screen 
 **What do participants keep afterwards?**
 
 Recordings on request, plus the real work each person did in your portal between sessions, which stays there after the program ends.
+
+**Should my team take HubSpot Academy onboarding courses first?**
+
+Yes. I recommend starting with the product basics, then using live sessions to practise the work each role does in your portal. If your new hires already know HubSpot, we can start with your team's rules and handoffs.
 
 ## Start With a Scoping Call
 

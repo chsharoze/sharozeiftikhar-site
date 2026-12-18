@@ -1,30 +1,50 @@
 ---
-title: "Fix HubSpot Original Source Attribution | Sharoze Iftikhar"
+title: "HubSpot Original Source: Values, Offline Sources, Fix"
 url: https://sharozeiftikhar.com/hubspot-source-attribution-fix/
-description: "Why HubSpot Original Source shows Offline Sources for non-HubSpot forms, and the tracking-cookie plus Forms API fix that restores true attribution."
+description: "HubSpot Original Source (now Original Traffic Source): the 10 values, drill-downs, why contacts land in Offline Sources, and the fix."
 ---
 
-# The HubSpot Original Source Attribution Fix
+# HubSpot Original Source and the Offline Sources Fix
 
-Contacts created outside HubSpot forms land in Offline Sources, and your channel reporting goes blind. Here is why it happens and the tracking-cookie plus Forms API pattern I use to restore true attribution.
+A lead can find you through paid search, fill out your website form and still show up under Offline Sources. I start by checking what the form sent.
 
-HubSpot's Original Source property records how a contact first found you, and contrary to popular belief it does not get overwritten. The real pain is different: when a contact is created by a non-HubSpot web form, an integration, or an import, HubSpot cannot connect them to a web session, so Original Source reads Offline Sources. On sites that cannot or do not use HubSpot forms, that can be nearly every lead. Organic, paid, social, referral: all of it collapses into one meaningless bucket, and every channel and campaign roll-up built on it is blind. This is one of the most common and most expensive attribution gaps in HubSpot, and it is fixable.
+When a campaign looks quiet, pick a lead you know came through it. Compare the form submission with the contact record. If the lead is there but the channel is missing, trace how the contact was created before you change the campaign budget.
+
+## What HubSpot Original Source means
+
+HubSpot now calls Original Source **Original Traffic Source**. It records the first known web source for a contact. Companies and deals mirror that value. There are ten possible values, including **Offline sources**. The table shows the other nine and the details to look for when you trace a visit.
+
+## Original Traffic Source drill-downs
+
+For a referral, the first drill-down tells you which domain sent the visitor. The second gives you the referring URL, so you can check which article or listing sent the lead.
+
+Original Traffic SourceDrill-Down 1Drill-Down 2 Organic searchSearch termSearch engine site Paid searchutm_campaignSearch term Email marketingutm_campaignEmail name from utm_content Organic socialSocial siteutm_campaign ReferralsReferring domainReferring URL AI ReferralsAI platform domain, such as chatgpt.comutm_campaign Other campaignsutm_campaignSource and medium Direct trafficEntrance URL Paid socialSocial siteutm_campaign
+
+You cannot edit the drill-downs directly. Editing Original Traffic Source clears both drill-downs and First Referring Site. I check those fields before making any changes.
 
 ## Why It Happens
 
-Original Source is written once, at contact creation, from the web session HubSpot can see. Contacts born from custom or third-party frontend forms, integrations, imports, and backend API calls have no session HubSpot can see, so they are stamped Offline Sources. The result is channel reporting that looks precise and is quietly empty, and teams making budget decisions while most of their website leads sit in a bucket that says nothing. For the marketing team that owns that reporting, [HubSpot training for teams](https://sharozeiftikhar.com/hubspot-training/) covers how source is captured and where it breaks.
+When a submission includes the visitor's tracking cookie, HubSpot can match the new contact to earlier anonymous visits. If it finds an earlier visit, it updates Original Traffic Source to the source of the earliest visit.
+
+A custom form that posts from your server can send a name and email address without the cookie. The same gap can occur with an import, integration or API call. Without a cookie to match to a visit, the contact shows Offline sources. When you group contacts by original source, those website leads end up alongside contacts you imported.
+
+## Offline sources vs Record Source
+
+HubSpot recommends **Record Source** for how a record was created. Use Original Traffic Source, including Offline sources, for traffic reporting. I keep the two questions separate. An import can explain how a contact got into the CRM while leaving the first visit unknown.
+
+I walk marketing teams through both properties on their own records in [HubSpot training for teams](https://sharozeiftikhar.com/hubspot-training/).
 
 ## The Fix: Tracking Cookie + Forms API
 
-Every visitor already carries a HubSpot tracking cookie with their full anonymous visit history. The fix bridges your frontend form to that history: on submit, the cookie is read and the submission is sent through the HubSpot Forms API with the cookie and page context attached. HubSpot creates the contact as if a native form had fired, resolves the true Original Source and drill-downs, and Offline Sources stops swallowing your website leads.
+I trace a test submission from the browser to your server. When the tracking cookie is available, I pass it along with the submission through the HubSpot Forms API. Then I compare the contact's Original Traffic Source and drill-downs with the visit I tested.
 
-## Works With Any Form
+## Keeping Your Existing Form
 
-The frontend stays yours. Custom-coded forms, Webflow, WordPress, Elementor, whatever renders the form keeps rendering it, with its design, validation, and UX untouched. The Forms API submission happens behind the scenes, so this works on stacks where HubSpot forms cannot be embedded at all, which is exactly where the Offline Sources problem is worst.
+I work with the form your visitors already use. On a custom site, Webflow or WordPress, I check where the form sends its data and adjust that handoff. The design and validation stay in place.
 
 ## Beyond Forms
 
-Forms are the biggest leak, but not the only one. For contacts created by integrations and imports, I capture the best available source context into dedicated reporting properties so those channels stop hiding inside Offline Sources too. Where true history is genuinely gone, I will tell you so rather than invent it, and everything from that point forward attributes cleanly.
+For imports and integrations, I look for evidence in the original files and submission history. If I can recover a campaign or referring URL, I keep that evidence in separate reporting properties. If the history is gone, I leave the source unknown.
 
 ## How It Works
 
@@ -37,26 +57,30 @@ Forms are the biggest leak, but not the only one. For contacts created by integr
 
 ### Bridge the Forms
 
-2. We wire your frontend forms to the HubSpot Forms API with the tracking cookie attached, so every new website contact resolves its true Original Source.
+2. We wire your form to the HubSpot Forms API and check that the submission includes the tracking cookie when available.
 3. 3
 
 ### Repoint Reporting
 
-3. We verify new contacts resolve true channels, reconstruct historical source where the data allows, and repoint reporting so Offline Sources stops masking your real channels.
+3. We verify test contacts against known visits and separate traffic reporting from reporting on how records were created.
 
 ## Frequently Asked Questions
 
 ### Why does HubSpot Original Source show Offline Sources for so many contacts?
 
-Original Source is set once, when the contact is created, and HubSpot does not overwrite it afterwards. The problem is how it gets set. If a contact is created by anything HubSpot cannot tie to a web session, such as a non-HubSpot form, an integration, an import, or a backend API call, HubSpot has no visit to attribute, so Original Source lands as Offline Sources. A lead who actually arrived through organic search or a paid campaign is simply invisible to channel reporting.
+A contact created without a tracking cookie has no visit to match, so Original Traffic Source reads Offline sources. This can happen with a server-side form, an import, an integration or an API call. If HubSpot later matches the contact to earlier anonymous cookie activity, it updates the source to the earliest visit.
 
 ### Can you fix contacts already sitting in Offline Sources?
 
-Going forward, every new website contact attributes correctly from day one. For existing records, the true source can often be reconstructed from form data, analytics history, or integration metadata and recorded in reporting properties. Where the history is genuinely gone, I will tell you so rather than invent it.
+Sometimes. I check the original submission, analytics history and integration data for evidence of the channel. If the evidence is there, I record it in separate reporting properties. I leave gaps where the history is missing.
 
 ### Does this mean replacing our forms with HubSpot forms?
 
-No. You keep whatever frontend form you already use. On submit, the visitor's HubSpot tracking cookie is read and the submission is passed to the HubSpot Forms API with that cookie attached. HubSpot then connects the contact to their full visit history and resolves the true Original Source. Your form's design, validation, and user experience do not change.
+No. I keep your existing form and pass the tracking cookie with the submission through the HubSpot Forms API when the cookie is available. Then I check the result on a test contact.
+
+### Can you change a contact's Original Source in HubSpot?
+
+Yes. You can edit Original Traffic Source on a contact record or in bulk. On Professional or Enterprise, you can also use the Edit record action in a workflow. Editing the source clears both drill-downs and First Referring Site.
 
 [Fix my source attribution](https://sharozeiftikhar.com/contact/)
 

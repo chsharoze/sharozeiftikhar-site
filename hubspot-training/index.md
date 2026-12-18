@@ -1,26 +1,28 @@
 ---
-title: "HubSpot Training for Teams | Certified Trainer, Hands-On"
+title: "HubSpot Certified Trainer | Team Training in Your Portal"
 url: https://sharozeiftikhar.com/hubspot-training/
-description: "Hands-on HubSpot training for sales, marketing and service teams, run in your own portal by a HubSpot Certified Trainer who builds what he teaches."
+description: "A HubSpot Certified Trainer running hands-on HubSpot training for sales, marketing, service and admin teams, live in your own portal."
 ---
 
-# HubSpot Training for Teams, Led by a Certified Trainer
+# HubSpot Certified Trainer: Training for Teams in Your Portal
 
 Hands-on HubSpot training for teams in sales, marketing, service and operations, run in your own portal.
 
-As a HubSpot Certified Trainer, my training programs are built on a simple premise: there is a vast difference between someone who knows HubSpot well and a certified trainer who understands how people actually learn the platform. Anyone can show you where the buttons are, but certified training is designed to translate complex CRM capabilities into daily habits that stick, ensuring your team is fully equipped to leverage HubSpot to drive business outcomes.
+As a HubSpot Certified Trainer, I start with a task your team finds difficult. If sales and marketing disagree about a lead, we open the record together. Marketing traces where the lead came from, the rep explains what happened next, and the manager checks what made it into the report. Then each person repeats their part on another record.
 
-## HubSpot Certified Trainer
+## What a HubSpot Certified Trainer is
 
-An official HubSpot Academy credential earned through an exam and a reviewed training practicum, on top of 26+ HubSpot certifications. [About the certification →](https://academy.hubspot.com/hubspot-certified-trainer)
+HubSpot Academy issued my HubSpot Certified Trainer credential. I earned it through an exam and a reviewed training practicum.
+
+You can check the badge above or [see my listing in HubSpot's trainer directory](https://academy.hubspot.com/hubspot-certified-trainer/find-a-trainer/sharoze-iftikhar).
 
 ## Why This Training Is Different
 
-The gap in most HubSpot training isn't knowledge of the interface, it's that the trainer has never had to make the portal **do real work**. I have. I built and operate [NetworkDays](https://networkdays.io/), a HubSpot actual business days calculator with a real OAuth install, write **custom-coded workflow actions**, and architected RevOps systems during a PE-backed three-company merger. So when your team asks "can HubSpot actually do this?", the answer is grounded in what the platform can genuinely deliver, not a sales deck. That's the difference between training that fades and training that changes how a team works.
+I build the systems I teach. I write **custom-coded workflow actions** and designed RevOps systems during a PE-backed three-company merger. I also built and operate [a HubSpot app for calculating business days](https://networkdays.io/). If a workflow is causing the problem, I can show your admin where I would change it.
 
 ## A Recent Example
 
-HubSpot's Agent Hub launched July 23, 2026. By mid-September, I had already run a live session for a client's admins and COO covering how Agent Hub actually works, how to build agents that support their own workflows, and how to read credit spend so agent usage has a real ROI answer instead of a guess. Most training closes that gap months late: by the time a generic course exists for a brand-new feature, a team has already spent weeks forming workarounds blind.
+HubSpot's Agent Hub came up in a live session I ran for a client's admins and COO. The admins wanted to build agents around their own workflows. The COO wanted to know what the team was getting for its credit spend. We worked through both questions in the same session.
 
 ## Who It's For
 
@@ -45,7 +47,7 @@ The outcome that actually matters to sales leaders and execs: a team that moves 
 
 ## Marketing Hub Training
 
-Marketing teams learn **lead scoring that reflects real buying signals** instead of a generic point system nobody revisits, workflow design for nurture and lifecycle stage changes, and campaign reporting that ties spend back to pipeline rather than stopping at form submissions. We also cover attribution reporting, including where HubSpot's default source data breaks down and how to fix it, a gap documented in detail in [this site's own attribution write-up](https://sharozeiftikhar.com/hubspot-source-attribution-fix/).
+Marketing teams learn **lead scoring that reflects real buying signals** instead of a generic point system nobody revisits, workflow design for nurture and lifecycle stage changes, and campaign reporting that ties spend back to pipeline rather than stopping at form submissions. We trace a lead from the first visit to a deal, check [why HubSpot Original Source shows Offline Sources](https://sharozeiftikhar.com/hubspot-source-attribution-fix/) and compare how [HubSpot multi-touch attribution](https://sharozeiftikhar.com/multi-touch-attribution/) models divide credit.
 
 ## Service Hub Training
 
@@ -53,11 +55,11 @@ Service teams learn to structure **ticket pipelines around actual resolution pat
 
 ## Operations Hub and the CRM Data Layer
 
-This is where most HubSpot training stops short, and where this training spends the most time. Teams learn the **custom object and association model** underneath every hub, programmable automation (custom-coded workflow actions, not just the drag-and-drop defaults), data sync and deduplication logic, and the governance habits that keep a data model clean as a team scales. The goal across every hub above is the same: self-sufficiency, so the team can maintain what gets built here without ongoing external help.
+This is where most HubSpot training stops short, and where this training spends the most time. Teams learn the **custom object and association model** underneath every hub, programmable automation (custom-coded workflow actions), data sync and deduplication logic, and the governance habits that keep a data model clean as a team scales. The goal across every hub above is the same: self-sufficiency, so the team can maintain what gets built here without ongoing external help.
 
 ## Why Certified
 
-**HubSpot Certified Trainers** are officially trained to teach the platform, providing structured instruction that supports real adoption. All training is remote-friendly and timezone-flexible, allowing global teams to align easily with zero travel overhead or logistical friction. You get a professional curriculum built around adult learning principles, aimed at stronger team performance.
+When you choose a trainer, ask how they will check that people can do the work on their own. I ask a rep to walk me through a deal they handled last week. If they have to stop and ask which stage to use, we work through that decision together.
 
 ## Frequently Asked Questions
 
@@ -67,7 +69,7 @@ Yes. I hold the HubSpot Certified Trainer credential, an official HubSpot Academ
 
 **What makes you different from other HubSpot trainers?**
 
-Most trainers teach the interface. I build the platform, custom-coded workflow actions, a HubSpot app, and full RevOps architectures, and then train teams on what I build. You get a trainer who understands HubSpot back-end and front-end, so the training maps to how your portal actually works rather than a generic curriculum.
+I build the systems I teach. If a rep keeps running into the same problem, I can look at the setup with your admin and work out whether we need to change the process or practise the task.
 
 **Do you offer remote HubSpot training?**
 
@@ -75,7 +77,7 @@ Yes. All training is delivered remotely via live, interactive video sessions. We
 
 **What HubSpot hubs do you train on?**
 
-We train on Sales Hub, Marketing Hub, Service Hub, and Data Hub (formerly Operations Hub). Special emphasis is placed on the core CRM layer (contacts, companies, deals, tickets, and custom objects) that underpins all hubs, ensuring data integrity across your entire stack.
+I run sessions on Sales Hub, Marketing Hub, Service Hub and Data Hub. We use the contacts, companies, deals, tickets and custom objects your team works with.
 
 **How is training scoped?**
 
@@ -84,6 +86,14 @@ Every engagement starts with a brief discovery call to understand your team's ro
 **How do I book HubSpot training with you?**
 
 Use the scheduler below to book a discovery call directly. Every engagement starts with a short call to scope your team's roles, current HubSpot usage, and process gaps before I build a custom training plan.
+
+**How do I find a HubSpot Certified Trainer?**
+
+Use HubSpot Academy's trainer directory. You can check my listing from the credential section above. Before booking, ask the trainer how they would teach a task your team struggles with in your portal.
+
+**What is the difference between a HubSpot Certified Trainer and a HubSpot consultant?**
+
+I do both jobs. As a consultant, I work out how your pipeline should run and build it. As a HubSpot Certified Trainer, I teach reps how to use it and managers how to spot a deal in the wrong stage.
 
 ## Ready to Enable Your Team?
 
