@@ -65,4 +65,4 @@ Iftikhar, S. (2026). Enforced Approval: Server-side approval of exact agent acti
 
 [Specification repository](https://github.com/chsharoze/enforced-approval) · [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.24379987) · [Version 0.3.0 DOI](https://doi.org/10.5281/zenodo.24947567) · [Sharoze Iftikhar on ORCID](https://orcid.org/0009-0007-6846-939X)
 
-Last updated: December 7, 2026
+Last updated: December 12, 2026

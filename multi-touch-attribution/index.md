@@ -100,4 +100,4 @@ I start with linear. Pick a won deal, list the interactions and divide the credi
 
 [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [HubSpot Source Attribution Fix →](https://sharozeiftikhar.com/hubspot-source-attribution-fix/) [About Sharoze →](https://sharozeiftikhar.com/about/)
 
-Last updated: August 5, 2026
+Last updated: December 18, 2026

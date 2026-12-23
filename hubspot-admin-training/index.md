@@ -74,4 +74,4 @@ Book a short scoping call below, not the training itself. Tell me where your adm
 
 Other Services: [HubSpot Team Training →](https://sharozeiftikhar.com/hubspot-training/) [RevOps Architecture →](https://sharozeiftikhar.com/services/#revops)
 
-Last updated: October 30, 2026
+Last updated: November 12, 2026

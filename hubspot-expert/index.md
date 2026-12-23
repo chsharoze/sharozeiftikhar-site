@@ -70,4 +70,4 @@ Book a short scoping call below, not the work itself. Bring the problem and what
 
 Other Services: [Services →](https://sharozeiftikhar.com/services/) [HubSpot Admin Training →](https://sharozeiftikhar.com/hubspot-admin-training/)
 
-Last updated: October 30, 2026
+Last updated: November 12, 2026

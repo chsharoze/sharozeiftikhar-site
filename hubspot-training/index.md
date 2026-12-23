@@ -101,4 +101,4 @@ Grab a time below for a short discovery call, not the training itself. We'll sco
 
 Other Services: [RevOps Architecture →](https://sharozeiftikhar.com/services/#revops) [AI Workflow Automation →](https://sharozeiftikhar.com/services/#automation)
 
-Last updated: November 12, 2026
+Last updated: December 18, 2026

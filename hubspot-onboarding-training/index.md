@@ -90,4 +90,4 @@ Tell me which roles are new to the portal and what they need to do in it. I will
 
 [Book a scoping call](https://sharozeiftikhar.com/contact/)
 
-Last updated: November 12, 2026
+Last updated: December 18, 2026

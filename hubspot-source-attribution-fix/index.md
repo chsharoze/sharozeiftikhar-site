@@ -86,4 +86,4 @@ Yes. You can edit Original Traffic Source on a contact record or in bulk. On Pro
 
 [Multi-Touch Attribution →](https://sharozeiftikhar.com/multi-touch-attribution/) [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [About Sharoze →](https://sharozeiftikhar.com/about/)
 
-Last updated: August 5, 2026
+Last updated: December 18, 2026
