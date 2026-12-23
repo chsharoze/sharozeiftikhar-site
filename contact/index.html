@@ -81,7 +81,8 @@
             "https://www.reddit.com/user/sharozeiftikhar/",
             "https://valuefirstcollective.com/directory/sharoze-iftikhar",
             "https://sharoze.dev/",
-            "https://dev.to/chsharoze"
+            "https://dev.to/chsharoze",
+            "https://coderlegion.com/user/Sharoze"
           ],
           "memberOf": {
             "@type": "Organization",
@@ -347,7 +348,7 @@
 
         @media (max-width: 860px) {
             .contact-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
                 gap: 2rem;
                 width: 100%;
                 margin-left: 0;
@@ -381,8 +382,11 @@
         }
 
         #contact-form {
-            min-height: 560px;
+            min-height: 945px;
         }
+
+        @media (max-width: 860px) { #contact-form { min-height: 875px; } }
+        @media (max-width: 480px) { #contact-form { min-height: 1120px; } }
 
         .meetings-iframe-container {
             width: 100%;
@@ -1510,6 +1514,9 @@ body {
             color: var(--accent-color);
             border-color: var(--accent-color);
         }
+
+        /* HubSpot Meetings sets min-width:312px on its iframe; below 352px that overflows the padded column, so let the container bleed into the side padding */
+        @media (max-width: 351px) { .meetings-iframe-container { margin-left: -16px; margin-right: -16px; } [data-agent-ready-booking] { margin-left: -20px; margin-right: -20px; } }
     </style>
 </head>
 <body>

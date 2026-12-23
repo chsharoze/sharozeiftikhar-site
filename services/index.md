@@ -32,6 +32,8 @@ I translate messy, real-world revenue problems into concrete HubSpot solutions, 
 
 Marketplace-grade apps and private integrations built on the HubSpot developer platform, from OAuth and webhooks to custom workflow actions.
 
+[Read how I built NetworkDays →](https://sharozeiftikhar.com/hubspot-business-days-calculator/)
+
 ### Custom HubSpot UI Cards
 
 React UI extensions that surface the right data and actions directly on the record, so your team stops tab-switching to get work done.
