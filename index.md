@@ -143,3 +143,5 @@ RevOps Field Notes is a free connector in the Claude directory. It answers from 
 [Add to Claude](https://claude.ai/directory/revops)
 
 [Other AI apps: add https://mcp.revopsdev.com/mcp as a custom connector](https://mcp.revopsdev.com/docs)
+
+Last updated: August 30, 2026

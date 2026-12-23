@@ -69,3 +69,5 @@ Book the scoping call below. After that you get a fixed-price scope in writing, 
 Book a short scoping call below, not the work itself. Bring the problem and what your portal looks like, and you get a fixed-price scope in writing.
 
 Other Services: [Services →](https://sharozeiftikhar.com/services/) [HubSpot Admin Training →](https://sharozeiftikhar.com/hubspot-admin-training/)
+
+Last updated: October 30, 2026

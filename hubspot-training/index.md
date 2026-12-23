@@ -100,3 +100,5 @@ I do both jobs. As a consultant, I work out how your pipeline should run and bui
 Grab a time below for a short discovery call, not the training itself. We'll scope your team's roles, current HubSpot usage, and process gaps, then I'll put together a custom training plan and quote.
 
 Other Services: [RevOps Architecture →](https://sharozeiftikhar.com/services/#revops) [AI Workflow Automation →](https://sharozeiftikhar.com/services/#automation)
+
+Last updated: November 12, 2026

@@ -61,3 +61,5 @@ Yes, I work exclusively with HubSpot. I am a deep HubSpot specialist rather than
 [Book a RevOps audit](https://sharozeiftikhar.com/contact/)
 
 [AI Workflow Automation →](https://sharozeiftikhar.com/ai-workflow-automation/) [HubSpot Training →](https://sharozeiftikhar.com/hubspot-training/)
+
+Last updated: August 5, 2026

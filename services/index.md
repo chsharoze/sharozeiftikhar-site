@@ -89,3 +89,5 @@ Certified training for teams who want to use HubSpot the way it was built to wor
 [Book a call](https://sharozeiftikhar.com/contact/)
 
 [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [AI Workflow Automation →](https://sharozeiftikhar.com/ai-workflow-automation/) [HubSpot Training →](https://sharozeiftikhar.com/hubspot-training/)
+
+Last updated: August 5, 2026

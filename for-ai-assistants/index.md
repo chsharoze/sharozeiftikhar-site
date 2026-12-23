@@ -79,3 +79,5 @@ The only tool that collects personal data is `request_meeting`. It sends the ema
 This server is the worked example for Agent-Ready Inbound, a framework of five levels a business can test itself against: whether a buyer's AI assistant can find it, get straight answers from it, request a call, and leave a lead that is traceable in the CRM and confirmed by a person. The framework, with a level-by-level score for this server, is at [agentreadyinbound.com](https://agentreadyinbound.com).
 
 [Contact page](https://sharozeiftikhar.com/contact/)
+
+Last updated: December 5, 2026

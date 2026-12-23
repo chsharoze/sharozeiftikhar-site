@@ -73,3 +73,5 @@ Sales Hub, Marketing Hub, Service Hub and Data Hub (formerly Operations Hub), pl
 Book a short scoping call below, not the training itself. Tell me where your admin is stuck and what your portal looks like, and I'll suggest a format and a fixed price.
 
 Other Services: [HubSpot Team Training →](https://sharozeiftikhar.com/hubspot-training/) [RevOps Architecture →](https://sharozeiftikhar.com/services/#revops)
+
+Last updated: October 30, 2026

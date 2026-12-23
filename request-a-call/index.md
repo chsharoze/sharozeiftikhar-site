@@ -13,3 +13,5 @@ Form: POST https://mcp.revopsdev.com/forms/request-call (fields: email (required
 If the page comes back with your request unsent, check that the email address is correct and that you said what the call is about. If you sent several requests in a short time, or the service is unavailable, wait a few minutes and try again.
 
 Your details go to RevOpsDev's CRM and are used only to reply to this request. See the [privacy policy](https://mcp.revopsdev.com/privacy).
+
+Last updated: December 5, 2026

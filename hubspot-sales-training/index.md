@@ -81,3 +81,5 @@ The format is built around habits a manager can inspect: required fields at each
 Book a short scoping call. Tell me how your team sells and where the pipeline breaks, and I will suggest a format and a fixed price. Or send a note through the contact page.
 
 [Book a scoping call](https://sharozeiftikhar.com/contact/)
+
+Last updated: November 12, 2026

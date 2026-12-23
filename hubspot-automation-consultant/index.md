@@ -87,3 +87,5 @@ First published on [Medium](https://medium.com/@sharoze.iftikhar/what-does-a-hub
 [Talk about your HubSpot automation](https://sharozeiftikhar.com/contact/)
 
 [Hire a HubSpot Expert →](https://sharozeiftikhar.com/hubspot-expert/) [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [About Sharoze →](https://sharozeiftikhar.com/about/)
+
+Last updated: December 8, 2026

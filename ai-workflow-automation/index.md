@@ -51,3 +51,5 @@ Start with a scoping call to identify the highest-value automation targets. We t
 [Scope an automation](https://sharozeiftikhar.com/contact/)
 
 [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [HubSpot Training →](https://sharozeiftikhar.com/hubspot-training/)
+
+Last updated: August 5, 2026

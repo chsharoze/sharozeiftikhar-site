@@ -39,3 +39,5 @@ Product details and direct installation [Visit networkdays.io](https://networkda
 Review the workflow actions, country calendars, company holiday support, CRM card, and Velocity Reports on the product site.
 
 [Explore NetworkDays](https://networkdays.io/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-case-study)
+
+Last updated: August 9, 2026

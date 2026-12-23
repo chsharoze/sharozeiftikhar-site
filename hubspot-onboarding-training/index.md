@@ -89,3 +89,5 @@ Yes. I recommend starting with the product basics, then using live sessions to p
 Tell me which roles are new to the portal and what they need to do in it. I will suggest a session plan and a fixed price, and you can decide from there.
 
 [Book a scoping call](https://sharozeiftikhar.com/contact/)
+
+Last updated: November 12, 2026

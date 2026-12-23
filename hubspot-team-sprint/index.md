@@ -111,3 +111,5 @@ Yes. HubSpot partner agencies can offer the Sprint to their own clients. It runs
 Pick a time below. We look at your team's size, hubs and the tasks that cause the most trouble, and I tell you plainly whether the Audit, the Sprint or neither is the right next step.
 
 Related: [HubSpot training for teams →](https://sharozeiftikhar.com/hubspot-training/) [Enforced Approval →](https://sharozeiftikhar.com/enforced-approval/)
+
+Last updated: December 23, 2026

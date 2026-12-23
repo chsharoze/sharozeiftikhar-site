@@ -80,3 +80,5 @@ Yes. Everything runs live and remote, recorded on request, and scheduled around 
 Bring one report that people argue about. We will start there, then scope the rest of the program and a fixed price.
 
 [Book a scoping call](https://sharozeiftikhar.com/contact/)
+
+Last updated: November 12, 2026

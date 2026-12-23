@@ -61,3 +61,5 @@ Yes, more than most teams expect. Mailbox providers watch how recipients react t
 [Book a deliverability audit](https://sharozeiftikhar.com/contact/)
 
 [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [All Services →](https://sharozeiftikhar.com/services/) [About Sharoze →](https://sharozeiftikhar.com/about/)
+
+Last updated: August 5, 2026
