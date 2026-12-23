@@ -80,6 +80,12 @@ A full review of your existing HubSpot automations to find what is broken, redun
 
 ## Enablement
 
+### HubSpot Team Sprint
+
+Three weeks of fixed-price team enablement in your own portal, for up to eight people. You can start with a Team Readiness Audit.
+
+[See the Sprint, the Audit and prices →](https://sharozeiftikhar.com/hubspot-team-sprint/)
+
 ### HubSpot Training
 
 Certified training for teams who want to use HubSpot the way it was built to work.
@@ -90,4 +96,4 @@ Certified training for teams who want to use HubSpot the way it was built to wor
 
 [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [AI Workflow Automation →](https://sharozeiftikhar.com/ai-workflow-automation/) [HubSpot Training →](https://sharozeiftikhar.com/hubspot-training/)
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
