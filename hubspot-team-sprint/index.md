@@ -28,9 +28,9 @@ Start with the Audit →
 
 ### Team Sprint
 
-$9,500
+$7,500
 
-Founding price for the first three teams, then $12,500
+Founding price for the first three teams, then $9,500
 
 Three weeks in your portal for up to eight people: a pre-audit, four workshops, up to eight written playbooks, a hands-off test, and 30 days of support afterwards.
 
@@ -112,4 +112,4 @@ Pick a time below. We look at your team's size, hubs and the tasks that cause th
 
 Related: [HubSpot training for teams →](https://sharozeiftikhar.com/hubspot-training/) [Enforced Approval →](https://sharozeiftikhar.com/enforced-approval/)
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
