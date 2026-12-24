@@ -120,7 +120,7 @@ Yes. I hold a HubSpot Certified Trainer credential alongside 26+ individual HubS
 
 **Do you work as a HubSpot freelancer?**
 
-Yes, I work as a HubSpot freelancer and independent consultant, not an agency. You work directly with me on every engagement: scoping, build, review, handoff. There is no account manager layer, no junior handoff mid-project, and no markup from subcontractors. That's a deliberate choice. It suits clients who want a single accountable builder on HubSpot work, and it keeps my focus narrow enough to stay genuinely expert rather than generalist.
+I'm a RevOps solutions architect and HubSpot Certified Trainer, and you can hire me directly, without an agency. You work directly with me on every engagement: scoping, build, review, handoff. There is no account manager layer, no junior handoff mid-project, and no markup from subcontractors. That's a deliberate choice. It suits clients who want a single accountable builder on HubSpot work, and it keeps my focus narrow enough to stay genuinely expert rather than generalist.
 
 **Are you a HubSpot Certified Trainer?**
 
@@ -144,4 +144,4 @@ RevOps Field Notes is a free connector in the Claude directory. It answers from 
 
 [Other AI apps: add https://mcp.revopsdev.com/mcp as a custom connector](https://mcp.revopsdev.com/docs)
 
-Last updated: December 18, 2026
+Last updated: December 24, 2026

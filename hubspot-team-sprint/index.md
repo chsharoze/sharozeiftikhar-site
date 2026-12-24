@@ -8,7 +8,7 @@ description: "A three-week, fixed-price HubSpot Team Sprint for up to eight peop
 
 Fixed-price team enablement in your own HubSpot portal, for up to eight people, with rules for AI agents included.
 
-Most HubSpot teams have one person who knows how the portal works, and everyone else asks that person. The Team Sprint spreads that knowledge across the team in three weeks. I look at how your team uses the portal today, run four workshops on your real records, write down how each recurring task is done, and finish with a hands-off test, plus one retest for any task a person misses. The price is fixed before we start.
+I'm Sharoze Iftikhar, a RevOps solutions architect and HubSpot Certified Trainer with 26+ HubSpot certifications. Most HubSpot teams have one person who knows how the portal works, and everyone else asks that person. The Team Sprint spreads that knowledge across the team in three weeks. I look at how your team uses the portal today, run four workshops on your real records, write down how each recurring task is done, and finish with a hands-off test, plus one retest for any task a person misses. The price is fixed before we start.
 
 ## Run by a HubSpot Certified Trainer who also builds
 

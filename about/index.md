@@ -54,7 +54,7 @@ Built and operate NetworkDays for HubSpot
 
 Enforced Approval: server-side approval of AI agent writes. [Read the spec](https://sharozeiftikhar.com/enforced-approval/)
 
-### Independent Consultant
+### RevOps Solutions Architect
 
 revopsdev.com + networkdays.io
 
@@ -62,4 +62,4 @@ revopsdev.com + networkdays.io
 
 ## [Work with me](https://sharozeiftikhar.com/contact/)
 
-Last updated: December 12, 2026
+Last updated: December 24, 2026
