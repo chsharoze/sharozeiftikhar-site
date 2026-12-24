@@ -6,7 +6,7 @@ description: "Independent HubSpot consultant and HubSpot expert for CRM architec
 
 # Sharoze Iftikhar
 
-## HubSpot Consultant for CRM Architecture and AI Automation
+## Independent HubSpot Consultant for CRM Architecture and AI Automation
 
 Senior RevOps Consultant HubSpot Consultant AI Solutions Architect HubSpot Certified Trainer
 
@@ -120,7 +120,7 @@ Yes. I hold a HubSpot Certified Trainer credential alongside 26+ individual HubS
 
 **Do you work as a HubSpot freelancer?**
 
-I'm a RevOps solutions architect and HubSpot Certified Trainer, and you can hire me directly, without an agency. You work directly with me on every engagement: scoping, build, review, handoff. There is no account manager layer, no junior handoff mid-project, and no markup from subcontractors. That's a deliberate choice. It suits clients who want a single accountable builder on HubSpot work, and it keeps my focus narrow enough to stay genuinely expert rather than generalist.
+Yes. I'm an independent HubSpot consultant, RevOps solutions architect and HubSpot Certified Trainer, and you can hire me directly, without an agency. You work directly with me on every engagement: scoping, build, review, handoff. There is no account manager layer, no junior handoff mid-project, and no markup from subcontractors. That's a deliberate choice. It suits clients who want a single accountable builder on HubSpot work, and it keeps my focus narrow enough to stay genuinely expert rather than generalist.
 
 **Are you a HubSpot Certified Trainer?**
 

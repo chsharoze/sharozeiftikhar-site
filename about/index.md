@@ -22,7 +22,7 @@ My approach is minimal and deliberate. I'd rather ship one thing that works than
 
 I work with clients worldwide - across time zones, mostly async, always with a bias toward systems that keep running whether or not I'm in the room. If you're a revenue team trying to make HubSpot do more, or you want AI automation that's actually wired into how your business operates rather than bolted on, that's the work I do.
 
-As a HubSpot consultant, my work sits at the intersection of CRM architecture and automation engineering. I design HubSpot implementations for revenue teams that have outgrown template setups: complex pipeline logic, custom-coded workflow actions, Data Hub syncs, and AI agents wired into the CRM rather than bolted on. The HubSpot Trainer credential and 26+ HubSpot certifications reflect depth across the platform, not breadth across agencies or industries. I'm also a solo practitioner, which means the person scoping your build is the person shipping it.
+As an independent HubSpot consultant, my work sits at the intersection of CRM architecture and automation engineering. I design HubSpot implementations for revenue teams that have outgrown template setups: complex pipeline logic, custom-coded workflow actions, Data Hub syncs, and AI agents wired into the CRM rather than bolted on. The HubSpot Trainer credential and 26+ HubSpot certifications reflect depth across the platform, not breadth across agencies or industries. I'm also a solo practitioner, which means the person scoping your build is the person shipping it.
 
 ## How I got to RevOps
 
@@ -54,7 +54,7 @@ Built and operate NetworkDays for HubSpot
 
 Enforced Approval: server-side approval of AI agent writes. [Read the spec](https://sharozeiftikhar.com/enforced-approval/)
 
-### RevOps Solutions Architect
+### Independent HubSpot Consultant
 
 revopsdev.com + networkdays.io
 
