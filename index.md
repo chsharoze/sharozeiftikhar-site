@@ -8,7 +8,7 @@ description: "Independent HubSpot consultant and HubSpot expert for CRM architec
 
 ## Independent HubSpot Consultant for CRM Architecture and AI Automation
 
-Senior RevOps Consultant HubSpot Consultant AI Solutions Architect HubSpot Certified Trainer
+Agent-Ready Revenue Systems Architect Senior RevOps Consultant HubSpot Certified Trainer
 
 [View LinkedIn](https://www.linkedin.com/in/sharoze/) [Get in Touch](https://sharozeiftikhar.com/contact/)
 
@@ -130,7 +130,7 @@ Yes, with 26+ HubSpot certifications. I build the platform, then train teams on 
 
 The products and sites I run, from client work to tools for AI assistants.
 
-[ **RevOpsDev**RevOps architecture and HubSpot builds ](https://revopsdev.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **NetworkDays**business days for HubSpot workflows ](https://networkdays.io/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **RevOps Field Notes**reviewed notes for AI assistants (MCP) ](https://claude.ai/directory/revops) [ **Agent-Ready Inbound**the framework for AI-assistant inbound ](https://agentreadyinbound.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **RevOps notes**practice notes ](https://revenueoperations.si/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack)
+[ **RevOpsDev**RevOps architecture and HubSpot builds ](https://revopsdev.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **NetworkDays**business days for HubSpot workflows ](https://networkdays.io/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **TouchJournal**governed UTM links and touch history in HubSpot ](https://touchjournal.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **RevOps Field Notes**reviewed notes for AI assistants (MCP) ](https://claude.ai/directory/revops) [ **Agent-Ready Inbound**the framework for AI-assistant inbound ](https://agentreadyinbound.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack) [ **RevOps notes**practice notes ](https://revenueoperations.si/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-stack)
 
 ## Let's make your revenue operations predictable.
 
@@ -144,4 +144,4 @@ RevOps Field Notes is a free connector in the Claude directory. It answers from 
 
 [Other AI apps: add https://mcp.revopsdev.com/mcp as a custom connector](https://mcp.revopsdev.com/docs)
 
-Last updated: December 24, 2026
+Last updated: December 26, 2026

@@ -6,7 +6,7 @@ description: "Independent HubSpot consultant and certified HubSpot Trainer with 
 
 # About Sharoze Iftikhar
 
-Senior RevOps Consultant, AI Solutions Architect, and HubSpot Certified Trainer.
+Agent-Ready Revenue Systems Architect, Senior RevOps Consultant, and HubSpot Certified Trainer.
 
 ## Background
 
@@ -62,4 +62,4 @@ revopsdev.com + networkdays.io
 
 ## [Work with me](https://sharozeiftikhar.com/contact/)
 
-Last updated: December 24, 2026
+Last updated: December 26, 2026
