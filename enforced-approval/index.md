@@ -20,8 +20,6 @@ Many write tools tell the model to show a change and ask for approval. They also
 
 A headless agent (one running with no person watching), a mistake or a prompt injection (instructions hidden in content the agent reads) can set that argument. An approval can be reused for a later, different change. Afterwards, there may be no record showing who approved what. Asking the model to confirm leaves these gaps at the point where the server makes the write.
 
-Approval is one part of AI agent governance. For what this looks like in a CRM, with dated tests, read [AI agent governance in HubSpot](https://sharozeiftikhar.com/hubspot-ai-agent-governance/).
-
 ## How it works
 
 1. **Hash the exact change.** The server builds a change object from the request, server, account and principal, the identity derived from the agent's credential. It computes a hash, leaving out fields that only claim approval happened.

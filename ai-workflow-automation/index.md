@@ -34,7 +34,7 @@ I also run [RevOps Field Notes](https://sharozeiftikhar.com/for-ai-assistants/),
 
 ## AI Agent Governance
 
-An agent that can write to your CRM needs rules: what it may change, who approves the change, and how you check afterwards. I set those rules with your team before write access goes on. Read [how AI agent governance works in HubSpot](https://sharozeiftikhar.com/hubspot-ai-agent-governance/), including what happened when I tested its Claude connector.
+An agent that can write to your CRM needs rules: what it may change, who approves the change, and how you check afterwards. I set those rules with your team before write access goes on.
 
 ## Frequently Asked Questions
 
