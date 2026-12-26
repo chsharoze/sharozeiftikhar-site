@@ -1,14 +1,20 @@
 ---
-title: "HubSpot RevOps & CRM Architecture | Sharoze Iftikhar"
+title: "Revenue Operations Consultant for HubSpot | Sharoze Iftikhar"
 url: https://sharozeiftikhar.com/revops-architecture/
-description: "CRM design, pipeline structure, and reporting that makes HubSpot report the truth. RevOps architecture for B2B revenue teams."
+description: "Revenue operations consultant for B2B teams on HubSpot: CRM data model, pipeline, automation and reporting, designed and built by the same person."
 ---
 
-# HubSpot RevOps Architecture & CRM Design
+# Revenue Operations Consultant for HubSpot Architecture
 
 Pipeline structure, reporting, and data model design that makes HubSpot actually report the truth.
 
 The problem with most CRM setups is they don't reflect the real sales motion, resulting in broken attribution and reports that nobody in leadership trusts. When object relationships are poorly mapped and lifecycle syncing is broken, manual workarounds multiply and data integrity deteriorates. I design and build clean HubSpot database architectures that map directly to your actual business operations, ensuring every stage, property, and calculation is kept clean and consistent.
+
+## What does a revenue operations consultant do?
+
+A revenue operations consultant fixes how marketing, sales and customer success share data, process and reporting. In HubSpot, that means agreeing the definitions, designing the data model and pipeline, automating the handoffs, and building reports that leadership can trust.
+
+I do both halves of that work: the RevOps architecture and the HubSpot build. The person who designs your system is the person who ships it.
 
 ## CRM & Data Model Design
 
@@ -62,4 +68,4 @@ Yes, I work exclusively with HubSpot. I am a deep HubSpot specialist rather than
 
 [AI Workflow Automation →](https://sharozeiftikhar.com/ai-workflow-automation/) [HubSpot Training →](https://sharozeiftikhar.com/hubspot-training/)
 
-Last updated: August 5, 2026
+Last updated: December 26, 2026
