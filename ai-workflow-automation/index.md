@@ -32,6 +32,10 @@ I have a proven track record of shipping production-grade HubSpot extensions. I 
 
 I also run [RevOps Field Notes](https://sharozeiftikhar.com/for-ai-assistants/), a public MCP server that lets AI assistants search reviewed RevOps and HubSpot notes and send meeting requests a person confirms, and it is the worked example for [Agent-Ready Inbound](https://agentreadyinbound.com), a framework for testing whether a buyer's AI assistant can find a business, get answers and leave a traceable lead.
 
+## AI Agent Governance
+
+An agent that can write to your CRM needs rules: what it may change, who approves the change, and how you check afterwards. I set those rules with your team before write access goes on. Read [how AI agent governance works in HubSpot](https://sharozeiftikhar.com/hubspot-ai-agent-governance/), including what happened when I tested its Claude connector.
+
 ## Frequently Asked Questions
 
 ### Can you add AI to HubSpot workflows?
@@ -52,4 +56,4 @@ Start with a scoping call to identify the highest-value automation targets. We t
 
 [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [HubSpot Training →](https://sharozeiftikhar.com/hubspot-training/)
 
-Last updated: December 5, 2026
+Last updated: December 26, 2026

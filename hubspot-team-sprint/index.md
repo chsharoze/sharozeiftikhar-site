@@ -64,7 +64,7 @@ Each person has worked through their own tasks in the portal while I watched, an
 
 Teams are now connecting AI agents to HubSpot, through HubSpot's own agents and through assistants such as Claude and ChatGPT. One of the four workshops in every Sprint covers using them safely: what an agent can read and change in your portal, what it costs in credits, and which changes should wait for a person.
 
-If you want this written down as policy, the **Agent Governance Pack** is a $3,500 add-on. It sets who may build agents, which agent writes need a person's approval, and what the credit spend limits are. The approval rules follow [Enforced Approval](https://sharozeiftikhar.com/enforced-approval/), an open specification I wrote for holding agent writes until a person approves them.
+If you want this written down as policy, the **Agent Governance Pack** is a $3,500 add-on. It sets who may build agents, which agent writes need a person's approval, and what the credit spend limits are. The approval rules follow [Enforced Approval](https://sharozeiftikhar.com/enforced-approval/), an open specification I wrote for holding agent writes until a person approves them. For the reasons behind these rules, read [AI agent governance in HubSpot](https://sharozeiftikhar.com/hubspot-ai-agent-governance/).
 
 ## Who it is for
 
@@ -112,4 +112,4 @@ Pick a time below. We look at your team's size, hubs and the tasks that cause th
 
 Related: [HubSpot training for teams →](https://sharozeiftikhar.com/hubspot-training/) [Enforced Approval →](https://sharozeiftikhar.com/enforced-approval/)
 
-Last updated: December 24, 2026
+Last updated: December 26, 2026

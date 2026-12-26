@@ -62,7 +62,7 @@
       "name": "Enforced Approval: Server-side approval of exact agent actions",
       "version": "0.3.0",
       "datePublished": "2026-11-26",
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-26",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
       "identifier": [
         "https://doi.org/10.5281/zenodo.24379987",
@@ -1528,6 +1528,7 @@ body {
             <h2 class="section-title">The problem</h2>
             <p>Many write tools tell the model to show a change and ask for approval. They also accept an argument, filled in by the model, saying approval happened. The server cannot distinguish an approved call from an unapproved one: the party proposing the change also reports the approval.</p>
             <p>A headless agent (one running with no person watching), a mistake or a prompt injection (instructions hidden in content the agent reads) can set that argument. An approval can be reused for a later, different change. Afterwards, there may be no record showing who approved what. Asking the model to confirm leaves these gaps at the point where the server makes the write.</p>
+            <p>Approval is one part of AI agent governance. For what this looks like in a CRM, with dated tests, read <a href="/hubspot-ai-agent-governance/">AI agent governance in HubSpot</a>.</p>
 
             <h2 class="section-title">How it works</h2>
             <ol class="article-ol">
@@ -1565,7 +1566,7 @@ body {
             <h2 class="section-title">Links</h2>
             <p><a href="https://github.com/chsharoze/enforced-approval">Specification repository</a> &middot; <a href="https://doi.org/10.5281/zenodo.24379987">Concept DOI (all versions)</a> &middot; <a href="https://doi.org/10.5281/zenodo.24947567">Version 0.3.0 DOI</a> &middot; <a href="https://orcid.org/0009-0007-6846-939X">Sharoze Iftikhar on ORCID</a></p>
         </article>
-            <p class="last-updated" style="text-align:center;color:var(--text-secondary);font-size:0.85rem;margin:2.5rem 0 0;">Last updated: <time datetime="2026-12-12">December 12, 2026</time></p>
+            <p class="last-updated" style="text-align:center;color:var(--text-secondary);font-size:0.85rem;margin:2.5rem 0 0;">Last updated: <time datetime="2026-12-26">December 26, 2026</time></p>
         </main>
         <footer class="footer">
             <p class="copyright">&copy; 2026 Sharoze Iftikhar</p>
