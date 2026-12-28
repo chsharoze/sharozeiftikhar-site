@@ -6,7 +6,7 @@ description: "A HubSpot Certified Trainer running hands-on HubSpot training for 
 
 # HubSpot Certified Trainer: Training for Teams in Your Portal
 
-Hands-on HubSpot training for teams in sales, marketing, service and operations, run in your own portal.
+I'm Sharoze Iftikhar, a HubSpot Certified Trainer. I run hands-on HubSpot training for teams in sales, marketing, service and operations, in your own portal.
 
 As a HubSpot Certified Trainer, I start with a task your team finds difficult. If sales and marketing disagree about a lead, we open the record together. Marketing traces where the lead came from, the rep explains what happened next, and the manager checks what made it into the report. Then each person repeats their part on another record.
 
@@ -29,6 +29,8 @@ HubSpot's Agent Hub came up in a live session I ran for a client's admins and CO
 This training is built for **sales teams** who treat HubSpot as a CRM they reluctantly fill in, and **marketing teams** who know what they want but can't get HubSpot to do it. It is designed for **ops teams** inheriting a portal built by someone else, and **admins** who need to go deeper than YouTube tutorials. We align the tool with your business logic so your team actually uses it. New or inherited admins have their own track: [HubSpot admin training](https://sharozeiftikhar.com/hubspot-admin-training/).
 
 ## Training Formats
+
+If you want a fixed price and an end date, the [HubSpot Team Sprint](https://sharozeiftikhar.com/hubspot-team-sprint/) trains up to eight people over three weeks. You can also start smaller with a Team Readiness Audit.
 
 We deliver training through **live remote sessions** structured as half-day or full-day intensives, alongside highly focused, **role-specific workshops**. For organizations rolling out new HubSpot hubs or features, we provide **ongoing enablement** programs to ensure seamless adoption. Every format is fully tailored to your team's live pipeline environment and day-to-day operations.
 
@@ -101,4 +103,4 @@ Grab a time below for a short discovery call, not the training itself. We'll sco
 
 Other Services: [RevOps Architecture →](https://sharozeiftikhar.com/services/#revops) [AI Workflow Automation →](https://sharozeiftikhar.com/services/#automation)
 
-Last updated: December 18, 2026
+Last updated: December 28, 2026

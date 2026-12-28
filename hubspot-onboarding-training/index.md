@@ -6,7 +6,7 @@ description: "HubSpot Academy onboarding courses teach the product. This week-by
 
 # HubSpot Onboarding Training, Week by Week
 
-Onboarding for a team that is new to HubSpot, or for new hires joining a portal that already runs.
+Onboarding for a team that is new to HubSpot, or for new hires joining a portal that already runs. If your team already uses HubSpot, start with [HubSpot training for teams](https://sharozeiftikhar.com/hubspot-training/).
 
 A one-day workshop feels productive, then fades. People leave with notes, a demo portal and no practice, and three weeks later the same questions come back. Onboarding works better spaced out: a short session, a week of real work in the portal, another session that answers what came up. I run that program for teams new to HubSpot and for new hires joining a portal that already runs, with sessions built for each role instead of one agenda for everyone.
 
@@ -90,4 +90,4 @@ Tell me which roles are new to the portal and what they need to do in it. I will
 
 [Book a scoping call](https://sharozeiftikhar.com/contact/)
 
-Last updated: December 18, 2026
+Last updated: December 28, 2026
