@@ -16,7 +16,7 @@ HubSpot Academy issued my HubSpot Certified Trainer credential after an exam and
 
 ## Three ways to work together
 
-### Team Readiness Audit
+### [Team Readiness Audit](https://sharozeiftikhar.com/hubspot-training-audit/)
 
 $1,500
 

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.revopsdev/agent-ready-booking",
+  "version": "0.0.1",
+  "title": "Agent-Ready Booking",
+  "description": "Visitor-side scheduling for AI agents. Check a host's availability and request a meeting; the host confirms, or a rule the host wrote and can revoke does.",
+  "websiteUrl": "https://agentreadybooking.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentreadybooking.com/h/sharoze/mcp",
+      "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
+    }
+  ],
+  "tools": [
+    {
+      "name": "get_availability",
+      "title": "Get availability",
+      "description": "Read a host's open meeting windows in a given time zone."
+    },
+    {
+      "name": "request_meeting",
+      "title": "Request a meeting",
+      "description": "Submit a tentative meeting request with one to three proposed times. This is a request, not a booking; the host confirms, or a rule the host wrote and can revoke does."
+    },
+    {
+      "name": "add_request_details",
+      "title": "Add request details",
+      "description": "Add optional company, role, need, timeline or team size to an open meeting request, using the request_id and details_token from request_meeting. Fills only empty fields and returns the remaining missing_fields."
+    }
+  ]
+}

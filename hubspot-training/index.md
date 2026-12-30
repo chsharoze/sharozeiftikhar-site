@@ -30,7 +30,7 @@ This training is built for **sales teams** who treat HubSpot as a CRM they reluc
 
 ## Training Formats
 
-If you want a fixed price and an end date, the [HubSpot Team Sprint](https://sharozeiftikhar.com/hubspot-team-sprint/) trains up to eight people over three weeks. You can also start smaller with a Team Readiness Audit.
+If you want a fixed price and an end date, the [HubSpot Team Sprint](https://sharozeiftikhar.com/hubspot-team-sprint/) trains up to eight people over three weeks. You can also start smaller with a [Team Readiness Audit](https://sharozeiftikhar.com/hubspot-training-audit/).
 
 We deliver training through **live remote sessions** structured as half-day or full-day intensives, alongside highly focused, **role-specific workshops**. For organizations rolling out new HubSpot hubs or features, we provide **ongoing enablement** programs to ensure seamless adoption. Every format is fully tailored to your team's live pipeline environment and day-to-day operations.
 
