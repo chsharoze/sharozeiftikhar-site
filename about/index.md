@@ -14,7 +14,7 @@ I design HubSpot revenue systems and build AI automation for B2B revenue teams. 
 
 On the HubSpot side, I'm a **HubSpot Certified Trainer** with deep platform expertise. I've spent years inside the parts of HubSpot most consultants never touch: workflow actions and their real-world guardrails, CRM architecture and association schema, calculated properties, and **custom coded actions** that extend the platform beyond what the native toolset allows. I know not just what the UI exposes, but what the public API actually supports - and where the gaps are that quietly break revenue processes.
 
-The proof is in what I've shipped. I built **NetworkDays**, a HubSpot app that brings real business-day logic - holidays, working calendars, SLA timers - into HubSpot workflows, and you can [install it at networkdays.io](https://networkdays.io/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-about-app). Alongside client work, I run [revopsdev.com](https://revopsdev.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-about), my RevOps consulting practice. Building and operating my own products keeps me honest: I live with the same tradeoffs I recommend to clients.
+The proof is in what I've shipped. I built **NetworkDays**, a HubSpot app that adds business-day calculations, with holidays and working calendars, to HubSpot workflows, and you can [install it at networkdays.io](https://networkdays.io/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-about-app). Alongside client work, I run [revopsdev.com](https://revopsdev.com/?utm_source=sharozeiftikhar.com&utm_medium=referral&utm_campaign=si-about), my RevOps consulting practice. Building and operating my own products keeps me honest: I live with the same tradeoffs I recommend to clients.
 
 Read the [NetworkDays build journey](https://sharozeiftikhar.com/hubspot-business-days-calculator/) for the engineering and operating decisions behind the app.
 
@@ -62,4 +62,4 @@ revopsdev.com + networkdays.io
 
 ## [Work with me](https://sharozeiftikhar.com/contact/)
 
-Last updated: December 26, 2026
+Last updated: December 30, 2026
