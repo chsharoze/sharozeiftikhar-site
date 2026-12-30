@@ -39,7 +39,9 @@
 
   var hsp = window._hsp = window._hsp || [];
   hsp.push(['addPrivacyConsentListener', function (consent) {
-    if (consent && (consent.allowed || (consent.categories && consent.categories.analytics))) return start();
+    var analytics = consent && consent.categories && consent.categories.analytics;
+    // With a choice per category, "allowed" alone does not mean that analytics was accepted.
+    if (typeof analytics === 'boolean' ? analytics : consent && consent.allowed) return start();
     if (started) {
       window['ga-disable-' + GA] = true;
       window.clarity('consent', false);
@@ -57,7 +59,7 @@
     '#hs-eu-cookie-confirmation #hs-eu-cookie-confirmation-inner, #hs-eu-cookie-confirmation #hs-eu-cookie-confirmation-inner p { color: #f0f0f0 !important; font: 14px/1.55 Inter, system-ui, sans-serif !important; }',
     '#hs-eu-cookie-confirmation #hs-eu-cookie-confirmation-inner a:not([role=button]) { color: #f5a623 !important; }',
     '#hs-eu-cookie-confirmation #hs-eu-confirmation-button, #hs-eu-cookie-confirmation #hs-eu-decline-button { background: #f5a623 !important; border: 1px solid #f5a623 !important; color: #0d0d0d !important; font: 600 14px/1.4 Inter, system-ui, sans-serif !important; border-radius: 6px !important; }',
-    '#hs-eu-cookie-confirmation button:focus-visible { outline: 2px solid #f0f0f0 !important; outline-offset: 2px !important; }'
+    '#hs-eu-cookie-confirmation :focus-visible { outline: 2px solid #f0f0f0 !important; outline-offset: 2px !important; }'
   ].join('\n');
   document.head.appendChild(style);
 
