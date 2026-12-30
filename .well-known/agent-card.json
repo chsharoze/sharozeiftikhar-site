@@ -1,0 +1,59 @@
+{
+  "name": "Agent-Ready Booking for Sharoze Iftikhar",
+  "description": "Lists free meeting times for Sharoze Iftikhar and takes meeting requests. A request is not a booking: the person confirms by email, then Sharoze Iftikhar decides, or a rule Sharoze Iftikhar wrote and can revoke does.",
+  "supportedInterfaces": [
+    {
+      "url": "https://agentreadybooking.com/h/sharoze/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "RevOpsDev",
+    "url": "https://revopsdev.com"
+  },
+  "version": "0.2.0",
+  "documentationUrl": "https://agentreadybooking.com/llms.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "check-availability",
+      "name": "Check availability",
+      "description": "Returns free meeting times for Sharoze Iftikhar. Send a data part with action get_availability. Plain text also returns free times, plus the format of a meeting request.",
+      "tags": [
+        "calendar",
+        "scheduling",
+        "availability"
+      ],
+      "examples": [
+        "{\"action\":\"get_availability\",\"days\":7,\"timezone\":\"Europe/London\"}",
+        "When is Sharoze Iftikhar free?"
+      ]
+    },
+    {
+      "id": "request-meeting",
+      "name": "Request a meeting",
+      "description": "Sends a meeting request to Sharoze Iftikhar and returns a task to follow with GetTask. Needs a JSON object with action request_meeting, email, topic and 1 to 3 proposed_times. A meeting request is not a booking. Get the person's consent first, because it sends their contact details.",
+      "tags": [
+        "calendar",
+        "scheduling",
+        "meeting"
+      ],
+      "examples": [
+        "{\"action\":\"request_meeting\",\"email\":\"person@example.com\",\"topic\":\"HubSpot training for our team\",\"proposed_times\":[\"2027-01-11T13:00:00Z\"]}"
+      ]
+    }
+  ]
+}
