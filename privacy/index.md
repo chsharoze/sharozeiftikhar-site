@@ -16,14 +16,18 @@ I use three services to see how the site is used:
 - **Microsoft Clarity** records visits, such as clicks, scrolling and the text on the page, so that I can see where the site is unclear. What you type into form fields is hidden.
 - **HubSpot** connects visits to a contact when somebody sends me a form.
 
-They set cookies in your browser. You can block or delete cookies in your browser settings, and the site still works.
+If you visit from the EU, the UK, Switzerland, Norway, Iceland or Liechtenstein, I ask first. Google Analytics and Clarity start only if you accept, and HubSpot sets its tracking cookies only then. If you decline, the site still works.
+
+In other countries, these services start and set cookies when you open a page. You can block or delete cookies in your browser settings.
+
+If you saw the cookie banner, you can change your choice on this page at any time.
 
 The site is delivered through Cloudflare and GitHub Pages. Fonts, scripts and some images come from Google, Cloudflare and HubSpot. These companies receive your IP address, as with any website.
 
 ## When you use the AI assistant
 
 - An AI model that runs on Cloudflare reads your messages to answer them. Email addresses and phone numbers are taken out first.
-- Microsoft Clarity records the conversation, so that I can improve the answers. Messages with an email address or phone number are left out of the recording.
+- If Microsoft Clarity is running during your visit, it records the conversation, so that I can improve the answers. Messages with an email address or phone number are left out of the recording.
 - To limit misuse, a code made from your network address is kept for about a day.
 
 Please don't share personal or confidential data in the chat.
