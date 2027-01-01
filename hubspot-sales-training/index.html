@@ -2155,16 +2155,14 @@ body {
 
         if (!pending.length) return;
 
-        // Nothing is hidden at load. A section is hidden only when it is about to
-        // scroll into view (still below the screen) and is revealed as it enters,
-        // so a page rendered, captured or printed without scrolling shows everything.
+        // Text is never hidden: assistants and other tools read the page without scrolling.
+        // A section about to scroll into view is moved down a little and slides into place.
         if ((window.innerHeight || 0) >= 1800) return;
         revealTargets = pending;
 
         function reveal(batch) {
             gsap.to(batch, {
                 y: 0,
-                autoAlpha: 1,
                 duration: 0.6,
                 ease: 'power2.out',
                 stagger: 0.08,
@@ -2176,7 +2174,7 @@ body {
         function arm(el) {
             return function () {
                 if (revealTargets.indexOf(el) === -1) return;
-                gsap.set(el, { y: 24, autoAlpha: 0 });
+                gsap.set(el, { y: 24 });
             };
         }
         var k;
@@ -2213,7 +2211,7 @@ body {
         });
 
         // Safety net: if a trigger never fires, anything that has scrolled into
-        // view while still hidden is revealed on the next scroll or resize.
+        // view while still moved down slides into place on the next scroll or resize.
         var ticking = false;
         function sweep() {
             ticking = false;
@@ -2223,7 +2221,7 @@ body {
             for (j = 0; j < revealTargets.length; j += 1) {
                 var node = revealTargets[j];
                 if (node.getBoundingClientRect().top < limit &&
-                    window.getComputedStyle(node).opacity === '0' &&
+                    Number(gsap.getProperty(node, 'y')) >= 24 &&
                     !gsap.isTweening(node)) {
                     stuck.push(node);
                 }
