@@ -6,7 +6,7 @@ description: "A HubSpot Certified Trainer running hands-on HubSpot training for 
 
 # HubSpot Certified Trainer: Training for Teams in Your Portal
 
-I'm Sharoze Iftikhar, a HubSpot Certified Trainer. I run hands-on HubSpot training for teams in sales, marketing, service and operations, in your own portal.
+I'm Sharoze Iftikhar, a HubSpot Certified Trainer. I teach live, remote HubSpot training for sales, marketing, service and operations teams, inside your own portal and on your own records.
 
 As a HubSpot Certified Trainer, I start with a task your team finds difficult. If sales and marketing disagree about a lead, we open the record together. Marketing traces where the lead came from, the rep explains what happened next, and the manager checks what made it into the report. Then each person repeats their part on another record.
 
@@ -30,7 +30,7 @@ This training is built for **sales teams** who treat HubSpot as a CRM they reluc
 
 ## Training Formats
 
-If you want a fixed price and an end date, the [HubSpot Team Sprint](https://sharozeiftikhar.com/hubspot-team-sprint/) trains up to eight people over three weeks. You can also start smaller with a [Team Readiness Audit](https://sharozeiftikhar.com/hubspot-training-audit/).
+Start with a $1,500 [Team Readiness Audit](https://sharozeiftikhar.com/hubspot-training-audit/), or go straight to the three-week [HubSpot Team Sprint](https://sharozeiftikhar.com/hubspot-team-sprint/) for up to eight people. The Sprint is $7,500 for the first three teams, then $9,500.
 
 We deliver training through **live remote sessions** structured as half-day or full-day intensives, alongside highly focused, **role-specific workshops**. For organizations rolling out new HubSpot hubs or features, we provide **ongoing enablement** programs to ensure seamless adoption. Every format is fully tailored to your team's live pipeline environment and day-to-day operations.
 
@@ -103,4 +103,4 @@ Grab a time below for a short discovery call, not the training itself. We'll sco
 
 Other Services: [RevOps Architecture →](https://sharozeiftikhar.com/services/#revops) [AI Workflow Automation →](https://sharozeiftikhar.com/services/#automation)
 
-Last updated: December 28, 2026
+Last updated: January 2, 2027
