@@ -1,7 +1,7 @@
 ---
 title: "HubSpot Original Source: Values, Offline Sources, Fix"
 url: https://sharozeiftikhar.com/hubspot-source-attribution-fix/
-description: "HubSpot Original Source (now Original Traffic Source): the 10 values, drill-downs, why contacts land in Offline Sources, and the fix."
+description: "Website leads showing as Offline Sources in HubSpot? See why it happens, what each Original Source value means, and how to fix it with your current form."
 ---
 
 # HubSpot Original Source and the Offline Sources Fix
@@ -27,6 +27,8 @@ You cannot edit the drill-downs directly. Editing Original Traffic Source clears
 When a submission includes the visitor's tracking cookie, HubSpot can match the new contact to earlier anonymous visits. If it finds an earlier visit, it updates Original Traffic Source to the source of the earliest visit.
 
 A custom form that posts from your server can send a name and email address without the cookie. The same gap can occur with an import, integration or API call. Without a cookie to match to a visit, the contact shows Offline sources. When you group contacts by original source, those website leads end up alongside contacts you imported.
+
+**Not sure if this is happening to you?** [Describe one lead that shows the wrong source](https://sharozeiftikhar.com/contact/), no names needed, and I'll tell you what to check first.
 
 ## Offline sources vs Record Source
 
@@ -86,4 +88,4 @@ Yes. You can edit Original Traffic Source on a contact record or in bulk. On Pro
 
 [Multi-Touch Attribution →](https://sharozeiftikhar.com/multi-touch-attribution/) [RevOps Architecture →](https://sharozeiftikhar.com/revops-architecture/) [About Sharoze →](https://sharozeiftikhar.com/about/)
 
-Last updated: December 18, 2026
+Last updated: January 1, 2027
